@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-28T23:48:15.947Z",
+  "updatedAt": "2026-11-29T00:17:05.362Z",
   "stats": {
     "commits7d": 417,
     "commits30d": 1448,
-    "prsMerged7d": 102,
+    "prsMerged7d": 101,
     "prsMerged30d": 452,
     "releases30d": 0,
     "activeRepos7d": 2,
@@ -24,12 +24,6 @@
     "at": "2026-11-28T20:38:53Z"
   },
   "perDay": [
-    {
-      "day": "2026-10-30",
-      "commits": 60,
-      "added": 11330,
-      "removed": 1822
-    },
     {
       "day": "2026-10-31",
       "commits": 13,
@@ -203,6 +197,12 @@
       "commits": 5,
       "added": 619,
       "removed": 124
+    },
+    {
+      "day": "2026-11-29",
+      "commits": 0,
+      "added": 0,
+      "removed": 0
     }
   ],
   "languages": [
