@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-11-29T10:48:02.481Z",
+  "updatedAt": "2026-11-29T11:05:23.200Z",
   "stats": {
-    "commits7d": 424,
-    "commits30d": 1429,
-    "prsMerged7d": 96,
+    "commits7d": 422,
+    "commits30d": 1424,
+    "prsMerged7d": 95,
     "prsMerged30d": 427,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 126955,
-    "linesRemoved7d": 29811,
-    "linesAdded30d": 376022,
-    "linesRemoved30d": 75729,
+    "linesAdded7d": 126862,
+    "linesRemoved7d": 29782,
+    "linesAdded30d": 375700,
+    "linesRemoved30d": 75576,
     "linesPartial": false,
-    "ciRuns7d": 152,
+    "ciRuns7d": 153,
     "ciPassRate7d": 98,
-    "ciRuns30d": 161,
+    "ciRuns30d": 162,
     "ciPassRate30d": 98
   },
   "lastRun": {
     "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-11-29T09:38:52Z"
+    "at": "2026-11-29T10:51:40Z"
   },
   "perDay": [
     {
@@ -213,18 +213,18 @@
     },
     {
       "lang": "Python",
-      "added": 88087,
-      "removed": 12046
+      "added": 87972,
+      "removed": 12038
     },
     {
       "lang": "HTML",
-      "added": 26475,
-      "removed": 15897
+      "added": 26319,
+      "removed": 15755
     },
     {
       "lang": "Other",
-      "added": 25755,
-      "removed": 867
+      "added": 25704,
+      "removed": 864
     },
     {
       "lang": "Shell",
@@ -362,8 +362,8 @@
       29,
       24,
       28,
-      31,
-      51,
+      29,
+      48,
       49,
       20,
       8,
@@ -433,10 +433,17 @@
     },
     {
       "repo": "elevate-hub",
-      "commits": 482
+      "commits": 477
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-11-29T10:51:40Z",
+      "secs": 2287
+    },
     {
       "repo": "elevate-hub",
       "workflow": "CI",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-11-28T06:24:48Z",
       "secs": 13
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Deploy published staging applications",
-      "conclusion": "success",
-      "at": "2026-11-28T01:45:32Z",
-      "secs": 691
     }
   ],
   "releases": [],
