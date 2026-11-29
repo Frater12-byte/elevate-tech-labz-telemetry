@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-29T11:33:43.527Z",
+  "updatedAt": "2026-11-29T11:48:11.838Z",
   "stats": {
     "commits7d": 421,
-    "commits30d": 1419,
+    "commits30d": 1416,
     "prsMerged7d": 94,
     "prsMerged30d": 426,
     "releases30d": 0,
@@ -10,18 +10,18 @@
     "activeRepos30d": 2,
     "linesAdded7d": 126848,
     "linesRemoved7d": 29780,
-    "linesAdded30d": 373494,
-    "linesRemoved30d": 75285,
+    "linesAdded30d": 373065,
+    "linesRemoved30d": 75264,
     "linesPartial": false,
-    "ciRuns7d": 153,
+    "ciRuns7d": 154,
     "ciPassRate7d": 98,
-    "ciRuns30d": 161,
+    "ciRuns30d": 162,
     "ciPassRate30d": 98
   },
   "lastRun": {
     "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-11-29T10:51:40Z"
+    "at": "2026-11-29T11:43:24Z"
   },
   "perDay": [
     {
@@ -213,18 +213,18 @@
     },
     {
       "lang": "Python",
-      "added": 86594,
-      "removed": 12018
+      "added": 86265,
+      "removed": 12008
     },
     {
       "lang": "HTML",
-      "added": 26037,
-      "removed": 15487
+      "added": 26004,
+      "removed": 15477
     },
     {
       "lang": "Other",
-      "added": 25342,
-      "removed": 861
+      "added": 25275,
+      "removed": 860
     },
     {
       "lang": "Shell",
@@ -363,7 +363,7 @@
       24,
       27,
       29,
-      44,
+      41,
       49,
       20,
       8,
@@ -433,10 +433,17 @@
     },
     {
       "repo": "elevate-hub",
-      "commits": 472
+      "commits": 469
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-11-29T11:43:24Z",
+      "secs": 1720
+    },
     {
       "repo": "elevate-hub",
       "workflow": "CI",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-11-28T06:35:42Z",
       "secs": 667
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-11-28T06:24:48Z",
-      "secs": 13
     }
   ],
   "releases": [],
