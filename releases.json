@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-01T10:08:38.044Z",
+  "updatedAt": "2026-12-01T10:25:10.974Z",
   "stats": {
-    "commits7d": 403,
+    "commits7d": 397,
     "commits30d": 1461,
     "prsMerged7d": 93,
     "prsMerged30d": 410,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 127826,
-    "linesRemoved7d": 27734,
+    "linesAdded7d": 125700,
+    "linesRemoved7d": 27245,
     "linesAdded30d": 391728,
     "linesRemoved30d": 75773,
     "linesPartial": false,
-    "ciRuns7d": 144,
-    "ciPassRate7d": 98,
-    "ciRuns30d": 144,
-    "ciPassRate30d": 98
+    "ciRuns7d": 142,
+    "ciPassRate7d": 99,
+    "ciRuns30d": 142,
+    "ciPassRate30d": 99
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-01T10:06:30Z"
+    "at": "2026-12-01T10:21:02Z"
   },
   "perDay": [
     {
@@ -439,6 +439,27 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-01T10:21:02Z",
+      "secs": 18
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-01T10:19:39Z",
+      "secs": 992
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-01T10:09:24Z",
+      "secs": 1
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Terraform CI",
       "conclusion": "success",
       "at": "2026-12-01T10:06:30Z",
@@ -499,27 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-01T09:07:46Z",
       "secs": 690
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-01T09:03:16Z",
-      "secs": 14
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-01T09:01:30Z",
-      "secs": 15
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-01T08:57:53Z",
-      "secs": 1
     }
   ],
   "releases": [],
