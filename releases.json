@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-01T08:11:16.038Z",
+  "updatedAt": "2026-12-01T08:32:05.905Z",
   "stats": {
-    "commits7d": 416,
+    "commits7d": 410,
     "commits30d": 1452,
     "prsMerged7d": 92,
     "prsMerged30d": 409,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 130274,
-    "linesRemoved7d": 28585,
+    "linesAdded7d": 128650,
+    "linesRemoved7d": 28258,
     "linesAdded30d": 388727,
     "linesRemoved30d": 75375,
     "linesPartial": false,
-    "ciRuns7d": 148,
+    "ciRuns7d": 150,
     "ciPassRate7d": 97,
-    "ciRuns30d": 148,
+    "ciRuns30d": 150,
     "ciPassRate30d": 97
   },
   "lastRun": {
-    "repo": "yalator-v2",
+    "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-12-01T07:58:47Z"
+    "at": "2026-12-01T08:27:58Z"
   },
   "perDay": [
     {
@@ -438,6 +438,34 @@
   ],
   "recentRuns": [
     {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-01T08:27:58Z",
+      "secs": 2061
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-01T08:27:15Z",
+      "secs": 1756
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-01T08:22:02Z",
+      "secs": 1
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-01T08:15:19Z",
+      "secs": 1006
+    },
+    {
       "repo": "yalator-v2",
       "workflow": "Controlled drain",
       "conclusion": "success",
@@ -492,34 +520,6 @@
       "conclusion": "skipped",
       "at": "2026-12-01T07:33:07Z",
       "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-01T07:24:51Z",
-      "secs": 12
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-01T07:22:47Z",
-      "secs": 11
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-01T07:17:01Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-01T07:16:34Z",
-      "secs": 10
     }
   ],
   "releases": [],
