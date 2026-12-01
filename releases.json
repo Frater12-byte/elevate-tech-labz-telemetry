@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-01T13:39:54.856Z",
+  "updatedAt": "2026-12-01T13:51:23.528Z",
   "stats": {
-    "commits7d": 347,
+    "commits7d": 344,
     "commits30d": 1489,
-    "prsMerged7d": 92,
+    "prsMerged7d": 90,
     "prsMerged30d": 416,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 105352,
-    "linesRemoved7d": 21138,
+    "linesAdded7d": 104922,
+    "linesRemoved7d": 21094,
     "linesAdded30d": 394932,
     "linesRemoved30d": 76213,
     "linesPartial": false,
-    "ciRuns7d": 147,
+    "ciRuns7d": 148,
     "ciPassRate7d": 100,
-    "ciRuns30d": 147,
+    "ciRuns30d": 148,
     "ciPassRate30d": 100
   },
   "lastRun": {
-    "repo": "elevate-hub",
-    "conclusion": "cancelled",
-    "at": "2026-12-01T13:37:14Z"
+    "repo": "yalator-v2",
+    "conclusion": "success",
+    "at": "2026-12-01T13:46:59Z"
   },
   "perDay": [
     {
@@ -438,6 +438,27 @@
   ],
   "recentRuns": [
     {
+      "repo": "yalator-v2",
+      "workflow": "Publish staging release candidates",
+      "conclusion": "success",
+      "at": "2026-12-01T13:46:59Z",
+      "secs": 255
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-01T13:42:54Z",
+      "secs": 988
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-01T13:42:38Z",
+      "secs": 972
+    },
+    {
       "repo": "elevate-hub",
       "workflow": "CI",
       "conclusion": "cancelled",
@@ -499,27 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-01T12:54:23Z",
       "secs": 14
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-01T12:41:46Z",
-      "secs": 2303
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-01T12:41:23Z",
-      "secs": 1605
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Publish production release candidates",
-      "conclusion": "success",
-      "at": "2026-12-01T12:36:30Z",
-      "secs": 1312
     }
   ],
   "releases": [],
