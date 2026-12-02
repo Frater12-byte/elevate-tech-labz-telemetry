@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-02T11:24:38.544Z",
+  "updatedAt": "2026-12-02T11:38:38.803Z",
   "stats": {
-    "commits7d": 292,
+    "commits7d": 291,
     "commits30d": 1476,
-    "prsMerged7d": 78,
-    "prsMerged30d": 414,
+    "prsMerged7d": 76,
+    "prsMerged30d": 413,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 93362,
-    "linesRemoved7d": 19742,
+    "linesAdded7d": 93149,
+    "linesRemoved7d": 19714,
     "linesAdded30d": 393678,
     "linesRemoved30d": 76001,
     "linesPartial": false,
-    "ciRuns7d": 158,
+    "ciRuns7d": 156,
     "ciPassRate7d": 100,
-    "ciRuns30d": 158,
+    "ciRuns30d": 156,
     "ciPassRate30d": 100
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "skipped",
-    "at": "2026-12-02T11:21:54Z"
+    "at": "2026-12-02T11:31:29Z"
   },
   "perDay": [
     {
@@ -441,6 +441,13 @@
       "repo": "yalator-v2",
       "workflow": "Claude Mention",
       "conclusion": "skipped",
+      "at": "2026-12-02T11:31:29Z",
+      "secs": 2
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
       "at": "2026-12-02T11:21:54Z",
       "secs": 10
     },
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-02T01:41:55Z",
       "secs": 15
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-02T01:39:52Z",
-      "secs": 1138
     }
   ],
   "releases": [],
