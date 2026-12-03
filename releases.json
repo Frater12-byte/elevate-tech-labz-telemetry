@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-03T12:57:31.475Z",
+  "updatedAt": "2026-12-03T13:16:32.248Z",
   "stats": {
-    "commits7d": 249,
-    "commits30d": 1446,
+    "commits7d": 247,
+    "commits30d": 1444,
     "prsMerged7d": 64,
     "prsMerged30d": 404,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 70691,
-    "linesRemoved7d": 11782,
-    "linesAdded30d": 388504,
-    "linesRemoved30d": 76221,
+    "linesAdded7d": 69500,
+    "linesRemoved7d": 11715,
+    "linesAdded30d": 387845,
+    "linesRemoved30d": 76102,
     "linesPartial": false,
-    "ciRuns7d": 146,
-    "ciPassRate7d": 100,
-    "ciRuns30d": 151,
-    "ciPassRate30d": 100
+    "ciRuns7d": 150,
+    "ciPassRate7d": 97,
+    "ciRuns30d": 155,
+    "ciPassRate30d": 97
   },
   "lastRun": {
     "repo": "yalator-v2",
-    "conclusion": "success",
-    "at": "2026-12-03T12:55:20Z"
+    "conclusion": "failure",
+    "at": "2026-12-03T13:11:37Z"
   },
   "perDay": [
     {
@@ -213,13 +213,13 @@
     },
     {
       "lang": "Python",
-      "added": 84564,
-      "removed": 11166
+      "added": 83914,
+      "removed": 11052
     },
     {
       "lang": "HTML",
-      "added": 25078,
-      "removed": 14127
+      "added": 25069,
+      "removed": 14122
     },
     {
       "lang": "Other",
@@ -287,7 +287,7 @@
       48,
       19,
       46,
-      27,
+      25,
       4,
       5,
       0,
@@ -433,10 +433,59 @@
     },
     {
       "repo": "elevate-hub",
-      "commits": 429
+      "commits": 427
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy published staging applications",
+      "conclusion": "failure",
+      "at": "2026-12-03T13:11:37Z",
+      "secs": 31
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Publish staging release candidates",
+      "conclusion": "failure",
+      "at": "2026-12-03T13:11:03Z",
+      "secs": 288
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-03T13:10:29Z",
+      "secs": 1240
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-03T13:09:13Z",
+      "secs": 1164
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-03T13:06:09Z",
+      "secs": 1026
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy published staging applications",
+      "conclusion": "failure",
+      "at": "2026-12-03T13:01:17Z",
+      "secs": 25
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Publish staging release candidates",
+      "conclusion": "failure",
+      "at": "2026-12-03T13:00:48Z",
+      "secs": 323
+    },
     {
       "repo": "yalator-v2",
       "workflow": "CI",
@@ -470,55 +519,6 @@
       "workflow": "Claude Mention",
       "conclusion": "skipped",
       "at": "2026-12-03T12:50:05Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-03T12:50:04Z",
-      "secs": 15
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-03T12:49:15Z",
-      "secs": 13
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-03T12:36:24Z",
-      "secs": 12
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-03T12:25:16Z",
-      "secs": 1137
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-03T12:24:39Z",
-      "secs": 1019
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-03T12:07:58Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-03T12:07:56Z",
       "secs": 1
     }
   ],
