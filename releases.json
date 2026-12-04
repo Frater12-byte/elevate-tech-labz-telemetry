@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-04T07:07:00.189Z",
+  "updatedAt": "2026-12-04T07:19:59.194Z",
   "stats": {
-    "commits7d": 209,
+    "commits7d": 208,
     "commits30d": 1399,
     "prsMerged7d": 54,
     "prsMerged30d": 390,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 52235,
-    "linesRemoved7d": 8715,
+    "linesAdded7d": 51268,
+    "linesRemoved7d": 8472,
     "linesAdded30d": 382437,
     "linesRemoved30d": 74781,
     "linesPartial": false,
-    "ciRuns7d": 147,
+    "ciRuns7d": 148,
     "ciPassRate7d": 96,
-    "ciRuns30d": 156,
+    "ciRuns30d": 157,
     "ciPassRate30d": 96
   },
   "lastRun": {
     "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-12-03T20:29:15Z"
+    "at": "2026-12-04T07:09:24Z"
   },
   "perDay": [
     {
@@ -441,6 +441,13 @@
       "repo": "elevate-hub",
       "workflow": "CI",
       "conclusion": "success",
+      "at": "2026-12-04T07:09:24Z",
+      "secs": 2313
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
       "at": "2026-12-03T20:29:15Z",
       "secs": 2292
     },
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-03T12:55:20Z",
       "secs": 1148
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Deploy Yalator Backend",
-      "conclusion": "success",
-      "at": "2026-12-03T12:54:57Z",
-      "secs": 355
     }
   ],
   "releases": [],
