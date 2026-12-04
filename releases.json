@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-04T10:33:57.286Z",
+  "updatedAt": "2026-12-04T10:48:18.401Z",
   "stats": {
-    "commits7d": 177,
-    "commits30d": 1380,
-    "prsMerged7d": 43,
-    "prsMerged30d": 383,
+    "commits7d": 176,
+    "commits30d": 1379,
+    "prsMerged7d": 42,
+    "prsMerged30d": 382,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 42769,
-    "linesRemoved7d": 7004,
-    "linesAdded30d": 378364,
-    "linesRemoved30d": 74039,
+    "linesAdded7d": 42412,
+    "linesRemoved7d": 6881,
+    "linesAdded30d": 378146,
+    "linesRemoved30d": 73958,
     "linesPartial": false,
-    "ciRuns7d": 133,
+    "ciRuns7d": 132,
     "ciPassRate7d": 95,
-    "ciRuns30d": 146,
+    "ciRuns30d": 145,
     "ciPassRate30d": 96
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "skipped",
-    "at": "2026-12-04T10:21:48Z"
+    "at": "2026-12-04T10:34:08Z"
   },
   "perDay": [
     {
@@ -213,13 +213,13 @@
     },
     {
       "lang": "Python",
-      "added": 80327,
-      "removed": 10603
+      "added": 80198,
+      "removed": 10593
     },
     {
       "lang": "HTML",
-      "added": 24076,
-      "removed": 13527
+      "added": 23987,
+      "removed": 13456
     },
     {
       "lang": "Other",
@@ -310,7 +310,7 @@
       10,
       8,
       4,
-      7,
+      6,
       21,
       12,
       5,
@@ -433,10 +433,17 @@
     },
     {
       "repo": "elevate-hub",
-      "commits": 392
+      "commits": 391
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-04T10:34:08Z",
+      "secs": 1
+    },
     {
       "repo": "yalator-v2",
       "workflow": "Claude Mention",
@@ -513,13 +520,6 @@
       "conclusion": "skipped",
       "at": "2026-12-04T09:08:09Z",
       "secs": 2
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-04T09:04:36Z",
-      "secs": 1
     }
   ],
   "releases": [],
