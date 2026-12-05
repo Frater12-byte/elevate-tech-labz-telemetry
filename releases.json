@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-04T23:48:05.257Z",
+  "updatedAt": "2026-12-05T00:14:56.725Z",
   "stats": {
-    "commits7d": 162,
+    "commits7d": 160,
     "commits30d": 1388,
     "prsMerged7d": 34,
     "prsMerged30d": 382,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 40062,
-    "linesRemoved7d": 6496,
+    "linesAdded7d": 39366,
+    "linesRemoved7d": 6271,
     "linesAdded30d": 380895,
     "linesRemoved30d": 74154,
     "linesPartial": false,
@@ -24,12 +24,6 @@
     "at": "2026-12-04T16:51:31Z"
   },
   "perDay": [
-    {
-      "day": "2026-11-05",
-      "commits": 136,
-      "added": 31136,
-      "removed": 6728
-    },
     {
       "day": "2026-11-06",
       "commits": 117,
@@ -203,6 +197,12 @@
       "commits": 7,
       "added": 843,
       "removed": 67
+    },
+    {
+      "day": "2026-12-05",
+      "commits": 0,
+      "added": 0,
+      "removed": 0
     }
   ],
   "languages": [
