@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-05T10:47:53.239Z",
+  "updatedAt": "2026-12-05T11:05:20.453Z",
   "stats": {
-    "commits7d": 152,
-    "commits30d": 1289,
-    "prsMerged7d": 31,
-    "prsMerged30d": 355,
+    "commits7d": 154,
+    "commits30d": 1288,
+    "prsMerged7d": 32,
+    "prsMerged30d": 356,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 56954,
-    "linesRemoved7d": 6113,
-    "linesAdded30d": 376099,
-    "linesRemoved30d": 68002,
+    "linesAdded7d": 59032,
+    "linesRemoved7d": 6135,
+    "linesAdded30d": 377906,
+    "linesRemoved30d": 67990,
     "linesPartial": false,
     "ciRuns7d": 132,
     "ciPassRate7d": 92,
-    "ciRuns30d": 147,
+    "ciRuns30d": 146,
     "ciPassRate30d": 93
   },
   "lastRun": {
@@ -200,9 +200,9 @@
     },
     {
       "day": "2026-12-05",
-      "commits": 0,
-      "added": 0,
-      "removed": 0
+      "commits": 2,
+      "added": 2078,
+      "removed": 22
     }
   ],
   "languages": [
@@ -213,8 +213,8 @@
     },
     {
       "lang": "Python",
-      "added": 75262,
-      "removed": 10241
+      "added": 77069,
+      "removed": 10229
     },
     {
       "lang": "Other",
@@ -336,8 +336,8 @@
       6,
       5,
       15,
-      11,
-      30,
+      9,
+      29,
       24,
       13,
       3,
@@ -387,7 +387,7 @@
       4,
       3,
       3,
-      0,
+      2,
       1,
       2,
       1,
@@ -433,7 +433,7 @@
     },
     {
       "repo": "elevate-hub",
-      "commits": 336
+      "commits": 335
     }
   ],
   "recentRuns": [
@@ -524,6 +524,20 @@
   ],
   "releases": [],
   "commits": [
+    {
+      "repo": "elevate-hub",
+      "sha": "85bdcc0",
+      "msg": "JPDM: reject",
+      "hidden": 53,
+      "at": "2026-12-05T09:43:03Z"
+    },
+    {
+      "repo": "elevate-hub",
+      "sha": "6f1d9d4",
+      "msg": "JPDM: add",
+      "hidden": 53,
+      "at": "2026-12-05T09:41:42Z"
+    },
     {
       "repo": "elevate-hub",
       "sha": "4917ac6",
@@ -789,20 +803,6 @@
       "msg": "Reps Hub:",
       "hidden": 48,
       "at": "2026-12-01T07:57:50Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "325e74c",
-      "msg": "fix(yara): an",
-      "hidden": 56,
-      "at": "2026-12-01T07:38:09Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "fa2e08d",
-      "msg": "#1559 review",
-      "hidden": 1,
-      "at": "2026-12-01T07:24:32Z"
     }
   ]
 }
