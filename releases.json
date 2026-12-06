@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-06T19:48:18.609Z",
+  "updatedAt": "2026-12-06T20:05:59.395Z",
   "stats": {
     "commits7d": 144,
     "commits30d": 1138,
-    "prsMerged7d": 31,
+    "prsMerged7d": 30,
     "prsMerged30d": 303,
     "releases30d": 0,
     "activeRepos7d": 2,
@@ -13,7 +13,7 @@
     "linesAdded30d": 349636,
     "linesRemoved30d": 61031,
     "linesPartial": false,
-    "ciRuns7d": 124,
+    "ciRuns7d": 123,
     "ciPassRate7d": 92,
     "ciRuns30d": 147,
     "ciPassRate30d": 93
