@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T14:48:05.823Z",
+  "updatedAt": "2026-12-07T15:06:12.387Z",
   "stats": {
     "commits7d": 61,
-    "commits30d": 1077,
+    "commits30d": 1075,
     "prsMerged7d": 23,
     "prsMerged30d": 301,
     "releases30d": 0,
@@ -10,18 +10,18 @@
     "activeRepos30d": 2,
     "linesAdded7d": 40550,
     "linesRemoved7d": 2508,
-    "linesAdded30d": 343527,
-    "linesRemoved30d": 57453,
+    "linesAdded30d": 343513,
+    "linesRemoved30d": 57447,
     "linesPartial": false,
-    "ciRuns7d": 118,
+    "ciRuns7d": 119,
     "ciPassRate7d": 92,
-    "ciRuns30d": 146,
+    "ciRuns30d": 147,
     "ciPassRate30d": 93
   },
   "lastRun": {
     "repo": "elevate-hub",
-    "conclusion": "cancelled",
-    "at": "2026-12-07T14:20:31Z"
+    "conclusion": "success",
+    "at": "2026-12-07T14:59:15Z"
   },
   "perDay": [
     {
@@ -208,8 +208,8 @@
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 184180,
-      "removed": 35770
+      "added": 184168,
+      "removed": 35766
     },
     {
       "lang": "Python",
@@ -218,8 +218,8 @@
     },
     {
       "lang": "Other",
-      "added": 44710,
-      "removed": 823
+      "added": 44708,
+      "removed": 821
     },
     {
       "lang": "HTML",
@@ -392,7 +392,7 @@
       2,
       1,
       1,
-      7,
+      5,
       0,
       4,
       4,
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 750
+      "commits": 748
     },
     {
       "repo": "elevate-hub",
@@ -437,6 +437,13 @@
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-07T14:59:15Z",
+      "secs": 2342
+    },
     {
       "repo": "elevate-hub",
       "workflow": "CI",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-07T11:14:44Z",
       "secs": 194
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-07T11:12:10Z",
-      "secs": 11
     }
   ],
   "releases": [],
