@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T14:33:41.183Z",
+  "updatedAt": "2026-12-07T14:48:05.823Z",
   "stats": {
     "commits7d": 61,
-    "commits30d": 1078,
+    "commits30d": 1077,
     "prsMerged7d": 23,
     "prsMerged30d": 301,
     "releases30d": 0,
@@ -10,8 +10,8 @@
     "activeRepos30d": 2,
     "linesAdded7d": 40550,
     "linesRemoved7d": 2508,
-    "linesAdded30d": 343543,
-    "linesRemoved30d": 57469,
+    "linesAdded30d": 343527,
+    "linesRemoved30d": 57453,
     "linesPartial": false,
     "ciRuns7d": 118,
     "ciPassRate7d": 92,
@@ -208,8 +208,8 @@
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 184196,
-      "removed": 35786
+      "added": 184180,
+      "removed": 35770
     },
     {
       "lang": "Python",
@@ -392,7 +392,7 @@
       2,
       1,
       1,
-      8,
+      7,
       0,
       4,
       4,
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 751
+      "commits": 750
     },
     {
       "repo": "elevate-hub",
