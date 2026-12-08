@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-08T07:47:55.390Z",
+  "updatedAt": "2026-12-08T08:07:37.052Z",
   "stats": {
-    "commits7d": 45,
+    "commits7d": 43,
     "commits30d": 1075,
     "prsMerged7d": 21,
     "prsMerged30d": 299,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 32096,
-    "linesRemoved7d": 2224,
+    "linesAdded7d": 32065,
+    "linesRemoved7d": 2218,
     "linesAdded30d": 343641,
     "linesRemoved30d": 57465,
     "linesPartial": false,
-    "ciRuns7d": 111,
-    "ciPassRate7d": 91,
-    "ciRuns30d": 137,
-    "ciPassRate30d": 93
+    "ciRuns7d": 109,
+    "ciPassRate7d": 90,
+    "ciRuns30d": 135,
+    "ciPassRate30d": 92
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "cancelled",
-    "at": "2026-12-08T07:46:24Z"
+    "at": "2026-12-08T08:05:53Z"
   },
   "perDay": [
     {
@@ -439,6 +439,34 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "cancelled",
+      "at": "2026-12-08T08:05:53Z",
+      "secs": 1188
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "cancelled",
+      "at": "2026-12-08T08:05:03Z",
+      "secs": 1141
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "failure",
+      "at": "2026-12-08T07:56:28Z",
+      "secs": 623
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Terraform CI",
+      "conclusion": "success",
+      "at": "2026-12-08T07:50:24Z",
+      "secs": 262
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "CI",
       "conclusion": "cancelled",
       "at": "2026-12-08T07:46:24Z",
@@ -492,34 +520,6 @@
       "conclusion": "cancelled",
       "at": "2026-12-08T06:18:12Z",
       "secs": 1274
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-08T06:03:21Z",
-      "secs": 1600
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-08T05:57:17Z",
-      "secs": 635
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-08T05:54:44Z",
-      "secs": 1083
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-08T05:45:29Z",
-      "secs": 2249
     }
   ],
   "releases": [],
