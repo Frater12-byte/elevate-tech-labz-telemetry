@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-08T05:47:59.146Z",
+  "updatedAt": "2026-12-08T06:09:59.119Z",
   "stats": {
-    "commits7d": 52,
+    "commits7d": 50,
     "commits30d": 1075,
     "prsMerged7d": 21,
     "prsMerged30d": 299,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 32698,
-    "linesRemoved7d": 2296,
+    "linesAdded7d": 32588,
+    "linesRemoved7d": 2287,
     "linesAdded30d": 343641,
     "linesRemoved30d": 57465,
     "linesPartial": false,
-    "ciRuns7d": 113,
+    "ciRuns7d": 115,
     "ciPassRate7d": 91,
-    "ciRuns30d": 142,
+    "ciRuns30d": 143,
     "ciPassRate30d": 93
   },
   "lastRun": {
-    "repo": "elevate-hub",
+    "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-08T05:45:29Z"
+    "at": "2026-12-08T06:03:21Z"
   },
   "perDay": [
     {
@@ -438,6 +438,27 @@
   ],
   "recentRuns": [
     {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-08T06:03:21Z",
+      "secs": 1600
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-08T05:57:17Z",
+      "secs": 635
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-08T05:54:44Z",
+      "secs": 1083
+    },
+    {
       "repo": "elevate-hub",
       "workflow": "CI",
       "conclusion": "success",
@@ -499,27 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-08T04:44:38Z",
       "secs": 871
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-08T04:42:09Z",
-      "secs": 413
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-07T14:59:15Z",
-      "secs": 2342
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-07T14:20:31Z",
-      "secs": 1938
     }
   ],
   "releases": [],
