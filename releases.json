@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-08T10:19:12.797Z",
+  "updatedAt": "2026-12-08T10:33:55.594Z",
   "stats": {
     "commits7d": 120,
-    "commits30d": 1176,
-    "prsMerged7d": 28,
-    "prsMerged30d": 307,
+    "commits30d": 1177,
+    "prsMerged7d": 29,
+    "prsMerged30d": 308,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 39348,
-    "linesRemoved7d": 3203,
-    "linesAdded30d": 354080,
-    "linesRemoved30d": 60153,
+    "linesAdded7d": 39215,
+    "linesRemoved7d": 3177,
+    "linesAdded30d": 354081,
+    "linesRemoved30d": 60155,
     "linesPartial": false,
-    "ciRuns7d": 113,
+    "ciRuns7d": 118,
     "ciPassRate7d": 96,
-    "ciRuns30d": 136,
+    "ciRuns30d": 140,
     "ciPassRate30d": 96
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-08T10:17:41Z"
+    "at": "2026-12-08T10:33:31Z"
   },
   "perDay": [
     {
@@ -194,9 +194,9 @@
     },
     {
       "day": "2026-12-07",
-      "commits": 16,
-      "added": 5032,
-      "removed": 472
+      "commits": 17,
+      "added": 5033,
+      "removed": 474
     },
     {
       "day": "2026-12-08",
@@ -213,8 +213,8 @@
     },
     {
       "lang": "Python",
-      "added": 89742,
-      "removed": 12676
+      "added": 89743,
+      "removed": 12678
     },
     {
       "lang": "Other",
@@ -259,7 +259,7 @@
       13,
       14,
       54,
-      40,
+      41,
       32,
       33,
       10,
@@ -433,10 +433,52 @@
     },
     {
       "repo": "elevate-hub",
-      "commits": 430
+      "commits": 431
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-08T10:33:31Z",
+      "secs": 1330
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-08T10:28:20Z",
+      "secs": 950
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-08T10:27:50Z",
+      "secs": 1553
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-08T10:26:31Z",
+      "secs": 910
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-08T10:24:56Z",
+      "secs": 636
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-08T10:24:49Z",
+      "secs": 830
+    },
     {
       "repo": "yalator-v2",
       "workflow": "Terraform CI",
@@ -478,48 +520,6 @@
       "conclusion": "skipped",
       "at": "2026-12-08T10:08:33Z",
       "secs": 0
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-08T10:08:33Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-08T10:08:32Z",
-      "secs": 1
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-08T10:00:32Z",
-      "secs": 2362
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-08T09:53:51Z",
-      "secs": 2330
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-08T09:29:06Z",
-      "secs": 2260
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-08T09:27:57Z",
-      "secs": 2147
     }
   ],
   "releases": [],
@@ -586,6 +586,13 @@
       "msg": "Content: replay",
       "hidden": 155,
       "at": "2026-12-07T12:14:37Z"
+    },
+    {
+      "repo": "elevate-hub",
+      "sha": "518475e",
+      "msg": "Hub: embed",
+      "hidden": 87,
+      "at": "2026-12-07T11:55:45Z"
     },
     {
       "repo": "elevate-hub",
@@ -796,13 +803,6 @@
       "msg": "Content: 0019",
       "hidden": 88,
       "at": "2026-12-04T12:20:05Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "0bd6ed0",
-      "msg": "Content: the",
-      "hidden": 171,
-      "at": "2026-12-04T11:41:40Z"
     }
   ]
 }
