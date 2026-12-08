@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-08T08:34:24.927Z",
+  "updatedAt": "2026-12-08T08:48:13.536Z",
   "stats": {
-    "commits7d": 43,
+    "commits7d": 41,
     "commits30d": 1075,
     "prsMerged7d": 26,
     "prsMerged30d": 305,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 32065,
-    "linesRemoved7d": 2218,
+    "linesAdded7d": 32027,
+    "linesRemoved7d": 2212,
     "linesAdded30d": 343641,
     "linesRemoved30d": 57465,
     "linesPartial": false,
-    "ciRuns7d": 114,
+    "ciRuns7d": 110,
     "ciPassRate7d": 90,
-    "ciRuns30d": 137,
+    "ciRuns30d": 133,
     "ciPassRate30d": 92
   },
   "lastRun": {
-    "repo": "elevate-hub",
-    "conclusion": "cancelled",
-    "at": "2026-12-08T08:30:11Z"
+    "repo": "yalator-v2",
+    "conclusion": "skipped",
+    "at": "2026-12-08T08:40:26Z"
   },
   "perDay": [
     {
@@ -438,6 +438,34 @@
   ],
   "recentRuns": [
     {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-08T08:40:26Z",
+      "secs": 1
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-08T08:40:26Z",
+      "secs": 1
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-08T08:40:00Z",
+      "secs": 8
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-08T08:36:28Z",
+      "secs": 2342
+    },
+    {
       "repo": "elevate-hub",
       "workflow": "CI",
       "conclusion": "cancelled",
@@ -492,34 +520,6 @@
       "conclusion": "cancelled",
       "at": "2026-12-08T08:05:53Z",
       "secs": 1188
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "cancelled",
-      "at": "2026-12-08T08:05:03Z",
-      "secs": 1141
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "failure",
-      "at": "2026-12-08T07:56:28Z",
-      "secs": 623
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Terraform CI",
-      "conclusion": "success",
-      "at": "2026-12-08T07:50:24Z",
-      "secs": 262
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-08T07:46:24Z",
-      "secs": 172
     }
   ],
   "releases": [],
