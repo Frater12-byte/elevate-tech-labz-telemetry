@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T11:06:48.175Z",
+  "updatedAt": "2026-12-09T11:21:20.389Z",
   "stats": {
     "commits7d": 155,
-    "commits30d": 1251,
+    "commits30d": 1248,
     "prsMerged7d": 41,
     "prsMerged30d": 322,
     "releases30d": 0,
@@ -10,18 +10,18 @@
     "activeRepos30d": 2,
     "linesAdded7d": 41442,
     "linesRemoved7d": 4463,
-    "linesAdded30d": 367670,
-    "linesRemoved30d": 63824,
+    "linesAdded30d": 367093,
+    "linesRemoved30d": 63723,
     "linesPartial": false,
-    "ciRuns7d": 132,
+    "ciRuns7d": 133,
     "ciPassRate7d": 98,
-    "ciRuns30d": 146,
+    "ciRuns30d": 147,
     "ciPassRate30d": 99
   },
   "lastRun": {
     "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-12-09T10:10:57Z"
+    "at": "2026-12-09T11:13:52Z"
   },
   "perDay": [
     {
@@ -208,13 +208,13 @@
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 185069,
-      "removed": 35664
+      "added": 184500,
+      "removed": 35567
     },
     {
       "lang": "Python",
-      "added": 95371,
-      "removed": 13327
+      "added": 95363,
+      "removed": 13323
     },
     {
       "lang": "Other",
@@ -259,7 +259,7 @@
       12,
       13,
       52,
-      42,
+      39,
       32,
       37,
       11,
@@ -429,14 +429,21 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 773
+      "commits": 771
     },
     {
       "repo": "elevate-hub",
-      "commits": 478
+      "commits": 477
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-09T11:13:52Z",
+      "secs": 2571
+    },
     {
       "repo": "elevate-hub",
       "workflow": "CI",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-09T07:36:35Z",
       "secs": 2115
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-09T07:33:51Z",
-      "secs": 13
     }
   ],
   "releases": [],
