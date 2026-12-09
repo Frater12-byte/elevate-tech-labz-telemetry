@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-09T09:24:43.059Z",
+  "updatedAt": "2026-12-09T09:38:55.881Z",
   "stats": {
-    "commits7d": 150,
-    "commits30d": 1248,
-    "prsMerged7d": 39,
-    "prsMerged30d": 320,
+    "commits7d": 153,
+    "commits30d": 1251,
+    "prsMerged7d": 41,
+    "prsMerged30d": 322,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 40421,
-    "linesRemoved7d": 4348,
-    "linesAdded30d": 366665,
-    "linesRemoved30d": 63713,
+    "linesAdded7d": 41118,
+    "linesRemoved7d": 4404,
+    "linesAdded30d": 367362,
+    "linesRemoved30d": 63769,
     "linesPartial": false,
-    "ciRuns7d": 128,
+    "ciRuns7d": 130,
     "ciPassRate7d": 98,
-    "ciRuns30d": 141,
+    "ciRuns30d": 143,
     "ciPassRate30d": 99
   },
   "lastRun": {
     "repo": "elevate-hub",
-    "conclusion": "success",
-    "at": "2026-12-09T09:08:18Z"
+    "conclusion": "cancelled",
+    "at": "2026-12-09T09:36:01Z"
   },
   "perDay": [
     {
@@ -200,9 +200,9 @@
     },
     {
       "day": "2026-12-09",
-      "commits": 5,
-      "added": 605,
-      "removed": 47
+      "commits": 8,
+      "added": 1302,
+      "removed": 103
     }
   ],
   "languages": [
@@ -213,18 +213,18 @@
     },
     {
       "lang": "Python",
-      "added": 94536,
-      "removed": 13271
+      "added": 95160,
+      "removed": 13322
     },
     {
       "lang": "Other",
-      "added": 46565,
-      "removed": 1134
+      "added": 46567,
+      "removed": 1136
     },
     {
       "lang": "HTML",
-      "added": 24539,
-      "removed": 12516
+      "added": 24610,
+      "removed": 12519
     },
     {
       "lang": "Shell",
@@ -308,7 +308,7 @@
       16,
       6,
       11,
-      8,
+      11,
       4,
       4,
       19,
@@ -433,10 +433,31 @@
     },
     {
       "repo": "elevate-hub",
-      "commits": 474
+      "commits": 477
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-09T09:36:01Z",
+      "secs": 145
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-09T09:26:35Z",
+      "secs": 2072
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-09T09:26:26Z",
+      "secs": 2052
+    },
     {
       "repo": "elevate-hub",
       "workflow": "CI",
@@ -499,31 +520,31 @@
       "conclusion": "success",
       "at": "2026-12-09T06:08:28Z",
       "secs": 2573
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-09T06:05:31Z",
-      "secs": 2425
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-09T05:35:47Z",
-      "secs": 1966
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-09T04:34:35Z",
-      "secs": 1
     }
   ],
   "releases": [],
   "commits": [
+    {
+      "repo": "elevate-hub",
+      "sha": "12f30dc",
+      "msg": "Remove unused",
+      "hidden": 55,
+      "at": "2026-12-09T08:44:14Z"
+    },
+    {
+      "repo": "elevate-hub",
+      "sha": "8a91b56",
+      "msg": "Restore ui.css",
+      "hidden": 43,
+      "at": "2026-12-09T08:22:06Z"
+    },
+    {
+      "repo": "elevate-hub",
+      "sha": "df691c8",
+      "msg": "Review stale",
+      "hidden": 56,
+      "at": "2026-12-09T08:19:15Z"
+    },
     {
       "repo": "elevate-hub",
       "sha": "3a980e6",
@@ -782,27 +803,6 @@
       "msg": "dev access",
       "hidden": 62,
       "at": "2026-12-08T10:11:12Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "5c1874d",
-      "msg": "infra: S3",
-      "hidden": 69,
-      "at": "2026-12-08T10:11:01Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "e13b2f2",
-      "msg": "access gate:",
-      "hidden": 63,
-      "at": "2026-12-08T10:10:50Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "1266216",
-      "msg": "Rooms and",
-      "hidden": 86,
-      "at": "2026-12-08T09:14:52Z"
     }
   ]
 }
