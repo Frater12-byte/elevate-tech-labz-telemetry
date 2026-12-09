@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-09T00:42:35.728Z",
+  "updatedAt": "2026-12-09T00:56:00.532Z",
   "stats": {
-    "commits7d": 165,
+    "commits7d": 164,
     "commits30d": 1260,
     "prsMerged7d": 36,
     "prsMerged30d": 321,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 43277,
-    "linesRemoved7d": 4986,
+    "linesAdded7d": 43174,
+    "linesRemoved7d": 4971,
     "linesAdded30d": 367575,
     "linesRemoved30d": 64133,
     "linesPartial": false,
-    "ciRuns7d": 119,
+    "ciRuns7d": 121,
     "ciPassRate7d": 98,
-    "ciRuns30d": 138,
+    "ciRuns30d": 140,
     "ciPassRate30d": 99
   },
   "lastRun": {
     "repo": "yalator-v2",
-    "conclusion": "skipped",
-    "at": "2026-12-09T00:30:23Z"
+    "conclusion": "success",
+    "at": "2026-12-09T00:53:49Z"
   },
   "perDay": [
     {
@@ -439,6 +439,27 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "Publish staging release candidates",
+      "conclusion": "success",
+      "at": "2026-12-09T00:53:49Z",
+      "secs": 280
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-09T00:49:06Z",
+      "secs": 1158
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-09T00:48:09Z",
+      "secs": 1101
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Claude Mention",
       "conclusion": "skipped",
       "at": "2026-12-09T00:30:23Z",
@@ -499,27 +520,6 @@
       "conclusion": "cancelled",
       "at": "2026-12-09T00:02:33Z",
       "secs": 434
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-09T00:02:26Z",
-      "secs": 15
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-08T23:55:36Z",
-      "secs": 553
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-08T23:55:32Z",
-      "secs": 13
     }
   ],
   "releases": [],
