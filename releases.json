@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-09T08:09:33.114Z",
+  "updatedAt": "2026-12-09T08:27:47.944Z",
   "stats": {
     "commits7d": 149,
-    "commits30d": 1249,
+    "commits30d": 1248,
     "prsMerged7d": 38,
-    "prsMerged30d": 320,
+    "prsMerged30d": 319,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
     "linesAdded7d": 40379,
     "linesRemoved7d": 4339,
-    "linesAdded30d": 366735,
-    "linesRemoved30d": 63793,
+    "linesAdded30d": 366632,
+    "linesRemoved30d": 63792,
     "linesPartial": false,
-    "ciRuns7d": 126,
+    "ciRuns7d": 127,
     "ciPassRate7d": 98,
     "ciRuns30d": 141,
     "ciPassRate30d": 99
   },
   "lastRun": {
-    "repo": "yalator-v2",
+    "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-12-09T07:48:00Z"
+    "at": "2026-12-09T08:19:44Z"
   },
   "perDay": [
     {
@@ -218,7 +218,7 @@
     },
     {
       "lang": "Other",
-      "added": 46633,
+      "added": 46566,
       "removed": 1172
     },
     {
@@ -233,8 +233,8 @@
     },
     {
       "lang": "Markdown",
-      "added": 4896,
-      "removed": 658
+      "added": 4860,
+      "removed": 657
     },
     {
       "lang": "Text",
@@ -256,7 +256,7 @@
       11,
       5,
       11,
-      13,
+      12,
       14,
       54,
       42,
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 776
+      "commits": 775
     },
     {
       "repo": "elevate-hub",
@@ -437,6 +437,13 @@
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-09T08:19:44Z",
+      "secs": 2550
+    },
     {
       "repo": "yalator-v2",
       "workflow": "CI",
@@ -512,13 +519,6 @@
       "workflow": "Claude Mention",
       "conclusion": "skipped",
       "at": "2026-12-09T04:26:11Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-09T04:26:10Z",
       "secs": 1
     }
   ],
