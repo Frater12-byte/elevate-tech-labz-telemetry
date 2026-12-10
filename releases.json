@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T09:49:38.331Z",
+  "updatedAt": "2026-12-10T10:07:26.945Z",
   "stats": {
     "commits7d": 171,
-    "commits30d": 1230,
+    "commits30d": 1228,
     "prsMerged7d": 46,
     "prsMerged30d": 320,
     "releases30d": 0,
@@ -10,18 +10,18 @@
     "activeRepos30d": 2,
     "linesAdded7d": 45005,
     "linesRemoved7d": 4212,
-    "linesAdded30d": 364658,
-    "linesRemoved30d": 63391,
+    "linesAdded30d": 364582,
+    "linesRemoved30d": 63379,
     "linesPartial": false,
-    "ciRuns7d": 133,
+    "ciRuns7d": 130,
     "ciPassRate7d": 95,
-    "ciRuns30d": 133,
+    "ciRuns30d": 130,
     "ciPassRate30d": 95
   },
   "lastRun": {
-    "repo": "elevate-hub",
+    "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-10T09:14:32Z"
+    "at": "2026-12-10T10:03:31Z"
   },
   "perDay": [
     {
@@ -213,8 +213,8 @@
     },
     {
       "lang": "Python",
-      "added": 96761,
-      "removed": 13752
+      "added": 96685,
+      "removed": 13740
     },
     {
       "lang": "Other",
@@ -284,7 +284,7 @@
       28,
       37,
       16,
-      67,
+      65,
       20,
       47,
       38,
@@ -433,10 +433,31 @@
     },
     {
       "repo": "elevate-hub",
-      "commits": 484
+      "commits": 482
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-10T10:03:31Z",
+      "secs": 15
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-10T10:03:03Z",
+      "secs": 1
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-10T10:02:58Z",
+      "secs": 1
+    },
     {
       "repo": "elevate-hub",
       "workflow": "CI",
@@ -499,27 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-10T08:47:19Z",
       "secs": 14
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-10T08:47:15Z",
-      "secs": 0
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-10T08:47:05Z",
-      "secs": 1153
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-10T08:46:53Z",
-      "secs": 10
     }
   ],
   "releases": [],
