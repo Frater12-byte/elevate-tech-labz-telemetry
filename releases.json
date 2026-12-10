@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-10T07:49:27.036Z",
+  "updatedAt": "2026-12-10T08:09:46.273Z",
   "stats": {
     "commits7d": 171,
     "commits30d": 1236,
     "prsMerged7d": 46,
-    "prsMerged30d": 321,
+    "prsMerged30d": 320,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
@@ -13,15 +13,15 @@
     "linesAdded30d": 365832,
     "linesRemoved30d": 63518,
     "linesPartial": false,
-    "ciRuns7d": 135,
+    "ciRuns7d": 137,
     "ciPassRate7d": 97,
-    "ciRuns30d": 135,
+    "ciRuns30d": 137,
     "ciPassRate30d": 97
   },
   "lastRun": {
-    "repo": "elevate-hub",
-    "conclusion": "cancelled",
-    "at": "2026-12-10T07:39:51Z"
+    "repo": "yalator-v2",
+    "conclusion": "success",
+    "at": "2026-12-10T08:06:27Z"
   },
   "perDay": [
     {
@@ -438,6 +438,48 @@
   ],
   "recentRuns": [
     {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-10T08:06:27Z",
+      "secs": 1035
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-10T08:01:50Z",
+      "secs": 13
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-10T08:01:46Z",
+      "secs": 2115
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-10T07:58:33Z",
+      "secs": 1766
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-10T07:49:30Z",
+      "secs": 1
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-10T07:49:29Z",
+      "secs": 17
+    },
+    {
       "repo": "elevate-hub",
       "workflow": "CI",
       "conclusion": "cancelled",
@@ -478,48 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-10T01:02:27Z",
       "secs": 13
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-10T01:02:20Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-09T18:24:26Z",
-      "secs": 1142
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-09T18:16:00Z",
-      "secs": 2638
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-09T18:05:46Z",
-      "secs": 22
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-09T18:05:37Z",
-      "secs": 10
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-09T18:00:26Z",
-      "secs": 1048
     }
   ],
   "releases": [],
