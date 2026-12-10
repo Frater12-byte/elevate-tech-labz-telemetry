@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T07:38:12.295Z",
+  "updatedAt": "2026-12-10T07:49:27.036Z",
   "stats": {
     "commits7d": 171,
-    "commits30d": 1237,
+    "commits30d": 1236,
     "prsMerged7d": 46,
     "prsMerged30d": 321,
     "releases30d": 0,
@@ -10,18 +10,18 @@
     "activeRepos30d": 2,
     "linesAdded7d": 45005,
     "linesRemoved7d": 4212,
-    "linesAdded30d": 366393,
-    "linesRemoved30d": 63519,
+    "linesAdded30d": 365832,
+    "linesRemoved30d": 63518,
     "linesPartial": false,
-    "ciRuns7d": 138,
+    "ciRuns7d": 135,
     "ciPassRate7d": 97,
-    "ciRuns30d": 138,
+    "ciRuns30d": 135,
     "ciPassRate30d": 97
   },
   "lastRun": {
     "repo": "elevate-hub",
-    "conclusion": "success",
-    "at": "2026-12-10T07:10:30Z"
+    "conclusion": "cancelled",
+    "at": "2026-12-10T07:39:51Z"
   },
   "perDay": [
     {
@@ -213,27 +213,27 @@
     },
     {
       "lang": "Python",
-      "added": 97413,
+      "added": 97240,
       "removed": 13794
     },
     {
       "lang": "Other",
-      "added": 46834,
+      "added": 46584,
       "removed": 931
     },
     {
       "lang": "HTML",
-      "added": 25125,
-      "removed": 12654
+      "added": 25100,
+      "removed": 12653
     },
     {
       "lang": "Shell",
-      "added": 5820,
+      "added": 5721,
       "removed": 456
     },
     {
       "lang": "Markdown",
-      "added": 4904,
+      "added": 4890,
       "removed": 665
     },
     {
@@ -281,7 +281,7 @@
       21,
       22,
       19,
-      29,
+      28,
       40,
       19,
       67,
@@ -433,10 +433,17 @@
     },
     {
       "repo": "elevate-hub",
-      "commits": 489
+      "commits": 488
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-10T07:39:51Z",
+      "secs": 1626
+    },
     {
       "repo": "elevate-hub",
       "workflow": "CI",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-09T18:00:26Z",
       "secs": 1048
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-09T17:43:14Z",
-      "secs": 11
     }
   ],
   "releases": [],
