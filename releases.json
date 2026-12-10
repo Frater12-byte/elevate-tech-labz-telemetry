@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:44:32.066Z",
+  "updatedAt": "2026-12-10T08:53:24.036Z",
   "stats": {
     "commits7d": 171,
     "commits30d": 1233,
@@ -13,15 +13,15 @@
     "linesAdded30d": 365180,
     "linesRemoved30d": 63446,
     "linesPartial": false,
-    "ciRuns7d": 134,
+    "ciRuns7d": 130,
     "ciPassRate7d": 96,
-    "ciRuns30d": 134,
+    "ciRuns30d": 130,
     "ciPassRate30d": 96
   },
   "lastRun": {
     "repo": "yalator-v2",
-    "conclusion": "skipped",
-    "at": "2026-12-10T08:28:19Z"
+    "conclusion": "cancelled",
+    "at": "2026-12-10T08:52:12Z"
   },
   "perDay": [
     {
@@ -439,87 +439,87 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-10T08:28:19Z",
-      "secs": 10
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-10T08:28:12Z",
-      "secs": 9
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-10T08:52:12Z",
+      "secs": 98
     },
     {
       "repo": "yalator-v2",
       "workflow": "Controlled drain",
       "conclusion": "success",
-      "at": "2026-12-10T08:28:08Z",
-      "secs": 16
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-10T08:28:00Z",
-      "secs": 17
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "failure",
-      "at": "2026-12-10T08:18:45Z",
-      "secs": 1028
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-10T08:17:11Z",
-      "secs": 2261
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-10T08:06:27Z",
-      "secs": 1035
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-10T08:01:50Z",
+      "at": "2026-12-10T08:52:07Z",
       "secs": 13
     },
     {
-      "repo": "elevate-hub",
+      "repo": "yalator-v2",
       "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-10T08:01:46Z",
-      "secs": 2115
+      "conclusion": "cancelled",
+      "at": "2026-12-10T08:50:52Z",
+      "secs": 227
     },
     {
-      "repo": "elevate-hub",
-      "workflow": "CI",
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
       "conclusion": "success",
-      "at": "2026-12-10T07:58:33Z",
-      "secs": 1766
+      "at": "2026-12-10T08:50:47Z",
+      "secs": 13
     },
     {
       "repo": "yalator-v2",
       "workflow": "Claude Mention",
       "conclusion": "skipped",
-      "at": "2026-12-10T07:49:30Z",
+      "at": "2026-12-10T08:50:45Z",
       "secs": 1
     },
     {
       "repo": "yalator-v2",
       "workflow": "Controlled drain",
       "conclusion": "success",
-      "at": "2026-12-10T07:49:29Z",
-      "secs": 17
+      "at": "2026-12-10T08:47:19Z",
+      "secs": 14
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-10T08:47:15Z",
+      "secs": 0
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-10T08:47:05Z",
+      "secs": 1153
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-10T08:46:53Z",
+      "secs": 10
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-10T08:46:45Z",
+      "secs": 13
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-10T08:45:26Z",
+      "secs": 2016
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "failure",
+      "at": "2026-12-10T08:44:26Z",
+      "secs": 1003
     }
   ],
   "releases": [],
