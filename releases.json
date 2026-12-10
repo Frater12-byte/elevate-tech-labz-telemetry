@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-10T13:07:49.532Z",
+  "updatedAt": "2026-12-10T13:23:25.986Z",
   "stats": {
     "commits7d": 182,
     "commits30d": 1236,
     "prsMerged7d": 49,
-    "prsMerged30d": 318,
+    "prsMerged30d": 313,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
@@ -21,7 +21,7 @@
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-10T13:03:20Z"
+    "at": "2026-12-10T13:19:27Z"
   },
   "perDay": [
     {
@@ -439,6 +439,13 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-10T13:19:27Z",
+      "secs": 979
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Controlled drain",
       "conclusion": "success",
       "at": "2026-12-10T13:03:20Z",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-10T12:29:53Z",
       "secs": 18
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-10T12:25:34Z",
-      "secs": 15
     }
   ],
   "releases": [],
