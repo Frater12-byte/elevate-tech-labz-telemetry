@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-11T11:21:38.231Z",
+  "updatedAt": "2026-12-11T11:34:24.724Z",
   "stats": {
-    "commits7d": 275,
+    "commits7d": 273,
     "commits30d": 1330,
-    "prsMerged7d": 59,
+    "prsMerged7d": 58,
     "prsMerged30d": 317,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 89547,
+    "linesAdded7d": 89456,
     "linesRemoved7d": 11032,
     "linesAdded30d": 404509,
     "linesRemoved30d": 69634,
     "linesPartial": false,
-    "ciRuns7d": 131,
+    "ciRuns7d": 132,
     "ciPassRate7d": 96,
-    "ciRuns30d": 131,
+    "ciRuns30d": 132,
     "ciPassRate30d": 96
   },
   "lastRun": {
     "repo": "elevate-hub",
-    "conclusion": "cancelled",
-    "at": "2026-12-11T11:21:35Z"
+    "conclusion": "success",
+    "at": "2026-12-11T11:32:31Z"
   },
   "perDay": [
     {
@@ -440,6 +440,34 @@
     {
       "repo": "elevate-hub",
       "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-11T11:32:31Z",
+      "secs": 1044
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-11T11:29:54Z",
+      "secs": 1119
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-11T11:27:54Z",
+      "secs": 999
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-11T11:24:14Z",
+      "secs": 446
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
       "conclusion": "cancelled",
       "at": "2026-12-11T11:21:35Z",
       "secs": 956
@@ -492,34 +520,6 @@
       "conclusion": "skipped",
       "at": "2026-12-11T11:11:17Z",
       "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-11T11:10:32Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Deploy published staging applications",
-      "conclusion": "success",
-      "at": "2026-12-11T11:04:37Z",
-      "secs": 682
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Publish staging release candidates",
-      "conclusion": "success",
-      "at": "2026-12-11T10:53:16Z",
-      "secs": 283
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Publish staging release candidates",
-      "conclusion": "success",
-      "at": "2026-12-11T10:53:12Z",
-      "secs": 267
     }
   ],
   "releases": [],
