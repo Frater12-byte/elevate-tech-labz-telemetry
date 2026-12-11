@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-11T14:23:23.069Z",
+  "updatedAt": "2026-12-11T14:37:26.701Z",
   "stats": {
-    "commits7d": 283,
-    "commits30d": 1346,
-    "prsMerged7d": 64,
-    "prsMerged30d": 320,
+    "commits7d": 284,
+    "commits30d": 1347,
+    "prsMerged7d": 65,
+    "prsMerged30d": 321,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 93502,
-    "linesRemoved7d": 11576,
-    "linesAdded30d": 407480,
-    "linesRemoved30d": 70108,
+    "linesAdded7d": 93503,
+    "linesRemoved7d": 11577,
+    "linesAdded30d": 407481,
+    "linesRemoved30d": 70109,
     "linesPartial": false,
-    "ciRuns7d": 148,
+    "ciRuns7d": 150,
     "ciPassRate7d": 95,
-    "ciRuns30d": 148,
+    "ciRuns30d": 150,
     "ciPassRate30d": 95
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-11T14:21:28Z"
+    "at": "2026-12-11T14:33:57Z"
   },
   "perDay": [
     {
@@ -200,9 +200,9 @@
     },
     {
       "day": "2026-12-11",
-      "commits": 34,
-      "added": 8212,
-      "removed": 1095
+      "commits": 35,
+      "added": 8213,
+      "removed": 1096
     }
   ],
   "languages": [
@@ -218,8 +218,8 @@
     },
     {
       "lang": "Other",
-      "added": 47671,
-      "removed": 949
+      "added": 47672,
+      "removed": 950
     },
     {
       "lang": "HTML",
@@ -366,7 +366,7 @@
       43,
       41,
       17,
-      6,
+      7,
       4,
       10,
       4,
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 826
+      "commits": 827
     },
     {
       "repo": "elevate-hub",
@@ -437,6 +437,41 @@
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-11T14:33:57Z",
+      "secs": 1619
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Publish staging release candidates",
+      "conclusion": "success",
+      "at": "2026-12-11T14:30:24Z",
+      "secs": 275
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-11T14:25:47Z",
+      "secs": 1129
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-11T14:24:33Z",
+      "secs": 13
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-11T14:23:52Z",
+      "secs": 998
+    },
     {
       "repo": "yalator-v2",
       "workflow": "Deploy published staging applications",
@@ -485,45 +520,17 @@
       "conclusion": "success",
       "at": "2026-12-11T14:12:22Z",
       "secs": 2645
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-11T14:10:58Z",
-      "secs": 972
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-11T14:07:27Z",
-      "secs": 13
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-11T14:07:15Z",
-      "secs": 17
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-11T14:06:40Z",
-      "secs": 764
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Publish staging release candidates",
-      "conclusion": "success",
-      "at": "2026-12-11T14:04:37Z",
-      "secs": 308
     }
   ],
   "releases": [],
   "commits": [
+    {
+      "repo": "yalator-v2",
+      "sha": "31b5710",
+      "msg": "chore(mobile): iOS",
+      "hidden": 18,
+      "at": "2026-12-11T14:07:00Z"
+    },
     {
       "repo": "yalator-v2",
       "sha": "6569136",
@@ -796,13 +803,6 @@
       "msg": "fix(admin): markup",
       "hidden": 42,
       "at": "2026-12-10T13:02:58Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "ba4313e",
-      "msg": "Confirmation queue:",
-      "hidden": 53,
-      "at": "2026-12-10T12:40:17Z"
     }
   ]
 }
