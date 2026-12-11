@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:08:14.728Z",
+  "updatedAt": "2026-12-11T09:23:30.303Z",
   "stats": {
     "commits7d": 192,
     "commits30d": 1246,
@@ -19,9 +19,9 @@
     "ciPassRate30d": 94
   },
   "lastRun": {
-    "repo": "elevate-hub",
-    "conclusion": "cancelled",
-    "at": "2026-12-11T09:08:02Z"
+    "repo": "yalator-v2",
+    "conclusion": "success",
+    "at": "2026-12-11T09:22:15Z"
   },
   "perDay": [
     {
@@ -438,6 +438,34 @@
   ],
   "recentRuns": [
     {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-11T09:22:15Z",
+      "secs": 14
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-11T09:22:08Z",
+      "secs": 1
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-11T09:21:08Z",
+      "secs": 9
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-11T09:21:08Z",
+      "secs": 14
+    },
+    {
       "repo": "elevate-hub",
       "workflow": "CI",
       "conclusion": "cancelled",
@@ -492,34 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-11T08:33:52Z",
       "secs": 1110
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-11T08:32:22Z",
-      "secs": 1151
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-11T08:22:35Z",
-      "secs": 733
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-11T08:22:32Z",
-      "secs": 14
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-11T08:22:18Z",
-      "secs": 1
     }
   ],
   "releases": [],
