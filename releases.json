@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-12T18:08:07.336Z",
+  "updatedAt": "2026-12-12T18:23:19.165Z",
   "stats": {
-    "commits7d": 278,
-    "commits30d": 1318,
-    "prsMerged7d": 67,
-    "prsMerged30d": 318,
+    "commits7d": 280,
+    "commits30d": 1320,
+    "prsMerged7d": 68,
+    "prsMerged30d": 319,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 70767,
-    "linesRemoved7d": 11543,
-    "linesAdded30d": 397299,
-    "linesRemoved30d": 68701,
+    "linesAdded7d": 71547,
+    "linesRemoved7d": 11599,
+    "linesAdded30d": 398079,
+    "linesRemoved30d": 68757,
     "linesPartial": false,
-    "ciRuns7d": 160,
+    "ciRuns7d": 158,
     "ciPassRate7d": 95,
-    "ciRuns30d": 160,
+    "ciRuns30d": 158,
     "ciPassRate30d": 95
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-12T17:48:17Z"
+    "at": "2026-12-12T18:22:54Z"
   },
   "perDay": [
     {
@@ -200,16 +200,16 @@
     },
     {
       "day": "2026-12-12",
-      "commits": 2,
-      "added": 9,
-      "removed": 6
+      "commits": 4,
+      "added": 789,
+      "removed": 62
     }
   ],
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 214807,
-      "removed": 40644
+      "added": 215587,
+      "removed": 40700
     },
     {
       "lang": "Python",
@@ -395,7 +395,7 @@
       5,
       0,
       3,
-      4,
+      6,
       1,
       0
     ],
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 828
+      "commits": 830
     },
     {
       "repo": "elevate-hub",
@@ -437,6 +437,13 @@
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-12T18:22:54Z",
+      "secs": 12
+    },
     {
       "repo": "yalator-v2",
       "workflow": "CI",
@@ -513,17 +520,24 @@
       "conclusion": "success",
       "at": "2026-12-12T16:53:15Z",
       "secs": 11
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Deploy published staging applications",
-      "conclusion": "success",
-      "at": "2026-12-12T15:49:20Z",
-      "secs": 365
     }
   ],
   "releases": [],
   "commits": [
+    {
+      "repo": "yalator-v2",
+      "sha": "a87ef40",
+      "msg": "fix(admin): a",
+      "hidden": 70,
+      "at": "2026-12-12T17:33:58Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "683a2b0",
+      "msg": "feat(admin): show",
+      "hidden": 49,
+      "at": "2026-12-12T17:16:24Z"
+    },
     {
       "repo": "yalator-v2",
       "sha": "3941486",
@@ -789,20 +803,6 @@
       "msg": "feat(mobile): reviews",
       "hidden": 46,
       "at": "2026-12-11T07:29:00Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "899084c",
-      "msg": "Statistics: read",
-      "hidden": 68,
-      "at": "2026-12-11T06:11:09Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "492af20",
-      "msg": "Reps Hub",
-      "hidden": 48,
-      "at": "2026-12-11T06:02:40Z"
     }
   ]
 }
