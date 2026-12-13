@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:06:56.243Z",
+  "updatedAt": "2026-12-13T05:21:27.897Z",
   "stats": {
     "commits7d": 280,
     "commits30d": 1309,
@@ -10,9 +10,9 @@
     "activeRepos30d": 2,
     "linesAdded7d": 71547,
     "linesRemoved7d": 11599,
-    "linesAdded30d": 394515,
-    "linesRemoved30d": 68662,
-    "linesPartial": false,
+    "linesAdded30d": 393969,
+    "linesRemoved30d": 68661,
+    "linesPartial": true,
     "ciRuns7d": 160,
     "ciPassRate7d": 95,
     "ciRuns30d": 160,
@@ -213,12 +213,12 @@
     },
     {
       "lang": "Python",
-      "added": 96088,
-      "removed": 13849
+      "added": 96033,
+      "removed": 13848
     },
     {
       "lang": "Other",
-      "added": 46579,
+      "added": 46107,
       "removed": 1160
     },
     {
@@ -228,7 +228,7 @@
     },
     {
       "lang": "Markdown",
-      "added": 4933,
+      "added": 4914,
       "removed": 653
     },
     {
