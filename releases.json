@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:36:19.843Z",
+  "updatedAt": "2026-12-14T10:48:45.530Z",
   "stats": {
     "commits7d": 307,
     "commits30d": 1273,
@@ -13,15 +13,15 @@
     "linesAdded30d": 356281,
     "linesRemoved30d": 68078,
     "linesPartial": true,
-    "ciRuns7d": 164,
+    "ciRuns7d": 165,
     "ciPassRate7d": 95,
-    "ciRuns30d": 164,
+    "ciRuns30d": 165,
     "ciPassRate30d": 95
   },
   "lastRun": {
     "repo": "yalator-v2",
-    "conclusion": "success",
-    "at": "2026-12-14T10:35:15Z"
+    "conclusion": "skipped",
+    "at": "2026-12-14T10:47:04Z"
   },
   "perDay": [
     {
@@ -439,6 +439,41 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-14T10:47:04Z",
+      "secs": 1
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-14T10:46:28Z",
+      "secs": 14
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy published staging applications",
+      "conclusion": "success",
+      "at": "2026-12-14T10:46:19Z",
+      "secs": 349
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Publish staging release candidates",
+      "conclusion": "success",
+      "at": "2026-12-14T10:40:27Z",
+      "secs": 202
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-14T10:37:02Z",
+      "secs": 1103
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Deploy Yalator Backend",
       "conclusion": "success",
       "at": "2026-12-14T10:35:15Z",
@@ -485,41 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-14T06:29:49Z",
       "secs": 772
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-14T06:15:14Z",
-      "secs": 1198
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-14T06:14:23Z",
-      "secs": 990
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-14T05:30:57Z",
-      "secs": 940
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-14T05:30:51Z",
-      "secs": 732
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Deploy published staging applications",
-      "conclusion": "success",
-      "at": "2026-12-13T11:24:01Z",
-      "secs": 511
     }
   ],
   "releases": [],
