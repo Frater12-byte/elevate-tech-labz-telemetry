@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-15T14:07:28.955Z",
+  "updatedAt": "2026-12-15T14:23:28.357Z",
   "stats": {
-    "commits7d": 296,
+    "commits7d": 294,
     "commits30d": 1320,
     "prsMerged7d": 65,
     "prsMerged30d": 296,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 91119,
-    "linesRemoved7d": 14448,
+    "linesAdded7d": 90881,
+    "linesRemoved7d": 14441,
     "linesAdded30d": 381184,
     "linesRemoved30d": 68847,
     "linesPartial": true,
-    "ciRuns7d": 143,
-    "ciPassRate7d": 93,
-    "ciRuns30d": 143,
-    "ciPassRate30d": 93
+    "ciRuns7d": 129,
+    "ciPassRate7d": 92,
+    "ciRuns30d": 129,
+    "ciPassRate30d": 92
   },
   "lastRun": {
-    "repo": "yalator-v2",
-    "conclusion": "cancelled",
-    "at": "2026-12-15T14:02:41Z"
+    "repo": "elevate-hub",
+    "conclusion": "success",
+    "at": "2026-12-15T14:20:54Z"
   },
   "perDay": [
     {
@@ -438,88 +438,88 @@
   ],
   "recentRuns": [
     {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "cancelled",
-      "at": "2026-12-15T14:02:41Z",
-      "secs": 137
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-15T14:02:40Z",
-      "secs": 136
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-15T14:00:29Z",
-      "secs": 33
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "cancelled",
-      "at": "2026-12-15T14:00:28Z",
-      "secs": 32
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "cancelled",
-      "at": "2026-12-15T14:00:15Z",
-      "secs": 186
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-15T14:00:05Z",
-      "secs": 176
-    },
-    {
       "repo": "elevate-hub",
       "workflow": "CI",
       "conclusion": "success",
-      "at": "2026-12-15T13:59:51Z",
-      "secs": 756
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-15T13:58:39Z",
-      "secs": 1071
+      "at": "2026-12-15T14:20:54Z",
+      "secs": 799
     },
     {
       "repo": "yalator-v2",
       "workflow": "CI",
       "conclusion": "cancelled",
-      "at": "2026-12-15T13:57:28Z",
-      "secs": 222
+      "at": "2026-12-15T14:19:11Z",
+      "secs": 291
     },
     {
       "repo": "yalator-v2",
       "workflow": "Controlled drain",
       "conclusion": "cancelled",
-      "at": "2026-12-15T13:57:27Z",
-      "secs": 221
+      "at": "2026-12-15T14:19:09Z",
+      "secs": 289
     },
     {
       "repo": "yalator-v2",
       "workflow": "CI",
       "conclusion": "cancelled",
-      "at": "2026-12-15T13:54:04Z",
-      "secs": 218
+      "at": "2026-12-15T14:14:39Z",
+      "secs": 156
     },
     {
       "repo": "yalator-v2",
       "workflow": "Controlled drain",
       "conclusion": "cancelled",
-      "at": "2026-12-15T13:54:03Z",
-      "secs": 217
+      "at": "2026-12-15T14:14:38Z",
+      "secs": 154
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "cancelled",
+      "at": "2026-12-15T14:12:21Z",
+      "secs": 113
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-15T14:12:10Z",
+      "secs": 102
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "cancelled",
+      "at": "2026-12-15T14:10:35Z",
+      "secs": 119
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-15T14:10:30Z",
+      "secs": 114
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "cancelled",
+      "at": "2026-12-15T14:10:29Z",
+      "secs": 11
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-15T14:10:29Z",
+      "secs": 11
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-15T14:08:55Z",
+      "secs": 70
     }
   ],
   "releases": [],
