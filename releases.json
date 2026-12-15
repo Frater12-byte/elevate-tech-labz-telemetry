@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:26:01.845Z",
+  "updatedAt": "2026-12-15T18:42:28.106Z",
   "stats": {
     "commits7d": 310,
     "commits30d": 1339,
@@ -21,7 +21,7 @@
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "cancelled",
-    "at": "2026-12-15T18:21:03Z"
+    "at": "2026-12-15T18:29:08Z"
   },
   "perDay": [
     {
@@ -441,6 +441,20 @@
       "repo": "yalator-v2",
       "workflow": "Controlled drain",
       "conclusion": "cancelled",
+      "at": "2026-12-15T18:29:08Z",
+      "secs": 502
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-15T18:29:08Z",
+      "secs": 502
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "cancelled",
       "at": "2026-12-15T18:21:03Z",
       "secs": 375
     },
@@ -506,20 +520,6 @@
       "conclusion": "cancelled",
       "at": "2026-12-15T18:05:07Z",
       "secs": 429
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "cancelled",
-      "at": "2026-12-15T17:58:17Z",
-      "secs": 160
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-15T17:58:16Z",
-      "secs": 159
     }
   ],
   "releases": [],
