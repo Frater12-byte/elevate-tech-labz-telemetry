@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-16T09:33:30.090Z",
+  "updatedAt": "2026-12-16T09:48:04.749Z",
   "stats": {
-    "commits7d": 276,
-    "commits30d": 1353,
-    "prsMerged7d": 67,
+    "commits7d": 275,
+    "commits30d": 1351,
+    "prsMerged7d": 65,
     "prsMerged30d": 301,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 78322,
-    "linesRemoved7d": 14512,
-    "linesAdded30d": 385273,
-    "linesRemoved30d": 70474,
+    "linesAdded7d": 76856,
+    "linesRemoved7d": 13596,
+    "linesAdded30d": 383260,
+    "linesRemoved30d": 70408,
     "linesPartial": true,
-    "ciRuns7d": 107,
-    "ciPassRate7d": 90,
-    "ciRuns30d": 107,
-    "ciPassRate30d": 90
+    "ciRuns7d": 112,
+    "ciPassRate7d": 91,
+    "ciRuns30d": 112,
+    "ciPassRate30d": 91
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-16T09:31:42Z"
+    "at": "2026-12-16T09:46:43Z"
   },
   "perDay": [
     {
@@ -208,8 +208,8 @@
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 204973,
-      "removed": 36453
+      "added": 203043,
+      "removed": 36391
     },
     {
       "lang": "Python",
@@ -223,17 +223,17 @@
     },
     {
       "lang": "Other",
-      "added": 26129,
+      "added": 26121,
       "removed": 1416
     },
     {
       "lang": "JSON",
-      "added": 4660,
-      "removed": 138
+      "added": 4605,
+      "removed": 134
     },
     {
       "lang": "Markdown",
-      "added": 3649,
+      "added": 3629,
       "removed": 559
     },
     {
@@ -257,7 +257,7 @@
       5,
       11,
       12,
-      11,
+      9,
       50,
       34,
       31,
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 777
+      "commits": 775
     },
     {
       "repo": "elevate-hub",
@@ -437,6 +437,48 @@
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy published staging applications",
+      "conclusion": "success",
+      "at": "2026-12-16T09:46:43Z",
+      "secs": 382
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-16T09:45:13Z",
+      "secs": 1205
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Publish staging release candidates",
+      "conclusion": "success",
+      "at": "2026-12-16T09:40:19Z",
+      "secs": 295
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-16T09:35:22Z",
+      "secs": 1021
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-16T09:35:16Z",
+      "secs": 1015
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-16T09:35:06Z",
+      "secs": 945
+    },
     {
       "repo": "yalator-v2",
       "workflow": "CI",
@@ -478,48 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-16T09:19:58Z",
       "secs": 1072
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-16T09:19:44Z",
-      "secs": 725
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-16T09:19:34Z",
-      "secs": 764
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-16T09:18:31Z",
-      "secs": 10
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-16T09:16:39Z",
-      "secs": 15
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "cancelled",
-      "at": "2026-12-16T09:10:31Z",
-      "secs": 1152
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-16T09:09:13Z",
-      "secs": 1074
     }
   ],
   "releases": [],
