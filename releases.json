@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:18:03.715Z",
+  "updatedAt": "2026-12-16T20:33:48.467Z",
   "stats": {
     "commits7d": 364,
     "commits30d": 1449,
@@ -13,15 +13,15 @@
     "linesAdded30d": 395241,
     "linesRemoved30d": 75236,
     "linesPartial": true,
-    "ciRuns7d": 156,
+    "ciRuns7d": 154,
     "ciPassRate7d": 94,
-    "ciRuns30d": 156,
+    "ciRuns30d": 154,
     "ciPassRate30d": 94
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "failure",
-    "at": "2026-12-16T20:17:54Z"
+    "at": "2026-12-16T20:31:45Z"
   },
   "perDay": [
     {
@@ -439,6 +439,27 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "failure",
+      "at": "2026-12-16T20:31:45Z",
+      "secs": 683
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Terraform CI",
+      "conclusion": "success",
+      "at": "2026-12-16T20:26:03Z",
+      "secs": 341
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-16T20:20:55Z",
+      "secs": 1
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Deploy published staging applications",
       "conclusion": "failure",
       "at": "2026-12-16T20:17:54Z",
@@ -499,27 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-16T19:26:03Z",
       "secs": 939
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-16T19:22:54Z",
-      "secs": 1145
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Publish staging release candidates",
-      "conclusion": "success",
-      "at": "2026-12-16T19:20:33Z",
-      "secs": 302
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-16T19:15:27Z",
-      "secs": 1143
     }
   ],
   "releases": [],
