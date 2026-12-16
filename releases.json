@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-16T10:18:21.041Z",
+  "updatedAt": "2026-12-16T10:33:38.406Z",
   "stats": {
     "commits7d": 283,
-    "commits30d": 1357,
-    "prsMerged7d": 66,
+    "commits30d": 1354,
+    "prsMerged7d": 65,
     "prsMerged30d": 302,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
     "linesAdded7d": 77709,
     "linesRemoved7d": 13696,
-    "linesAdded30d": 383911,
-    "linesRemoved30d": 69959,
+    "linesAdded30d": 382366,
+    "linesRemoved30d": 69932,
     "linesPartial": true,
-    "ciRuns7d": 113,
+    "ciRuns7d": 114,
     "ciPassRate7d": 92,
-    "ciRuns30d": 113,
+    "ciRuns30d": 114,
     "ciPassRate30d": 92
   },
   "lastRun": {
     "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-12-16T10:11:42Z"
+    "at": "2026-12-16T10:29:31Z"
   },
   "perDay": [
     {
@@ -208,8 +208,8 @@
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 203013,
-      "removed": 36389
+      "added": 201497,
+      "removed": 36363
     },
     {
       "lang": "Python",
@@ -223,13 +223,13 @@
     },
     {
       "lang": "Other",
-      "added": 26121,
+      "added": 26094,
       "removed": 1416
     },
     {
       "lang": "JSON",
-      "added": 4605,
-      "removed": 134
+      "added": 4603,
+      "removed": 133
     },
     {
       "lang": "Markdown",
@@ -258,7 +258,7 @@
       11,
       12,
       9,
-      48,
+      45,
       34,
       31,
       30,
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 774
+      "commits": 771
     },
     {
       "repo": "elevate-hub",
@@ -437,6 +437,13 @@
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-16T10:29:31Z",
+      "secs": 797
+    },
     {
       "repo": "elevate-hub",
       "workflow": "CI",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-16T09:31:42Z",
       "secs": 918
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-16T09:29:47Z",
-      "secs": 301
     }
   ],
   "releases": [],
