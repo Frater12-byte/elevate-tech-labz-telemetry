@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-17T08:07:28.960Z",
+  "updatedAt": "2026-12-17T08:21:02.902Z",
   "stats": {
-    "commits7d": 349,
-    "commits30d": 1426,
+    "commits7d": 347,
+    "commits30d": 1425,
     "prsMerged7d": 75,
     "prsMerged30d": 307,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 83365,
-    "linesRemoved7d": 16649,
-    "linesAdded30d": 391510,
-    "linesRemoved30d": 74975,
+    "linesAdded7d": 83277,
+    "linesRemoved7d": 16644,
+    "linesAdded30d": 391488,
+    "linesRemoved30d": 74972,
     "linesPartial": true,
-    "ciRuns7d": 162,
+    "ciRuns7d": 164,
     "ciPassRate7d": 91,
-    "ciRuns30d": 162,
+    "ciRuns30d": 164,
     "ciPassRate30d": 91
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-17T08:01:25Z"
+    "at": "2026-12-17T08:18:12Z"
   },
   "perDay": [
     {
@@ -208,8 +208,8 @@
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 206728,
-      "removed": 41074
+      "added": 206706,
+      "removed": 41071
     },
     {
       "lang": "Python",
@@ -282,7 +282,7 @@
       25,
       18,
       29,
-      46,
+      45,
       25,
       72,
       22,
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 837
+      "commits": 836
     },
     {
       "repo": "elevate-hub",
@@ -437,6 +437,20 @@
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Publish production release candidates",
+      "conclusion": "success",
+      "at": "2026-12-17T08:18:12Z",
+      "secs": 1409
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-17T08:14:10Z",
+      "secs": 1167
+    },
     {
       "repo": "yalator-v2",
       "workflow": "Terraform CI",
@@ -506,20 +520,6 @@
       "conclusion": "failure",
       "at": "2026-12-17T07:28:45Z",
       "secs": 5
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Publish staging release candidates",
-      "conclusion": "success",
-      "at": "2026-12-17T07:24:17Z",
-      "secs": 184
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-17T07:21:11Z",
-      "secs": 1157
     }
   ],
   "releases": [],
