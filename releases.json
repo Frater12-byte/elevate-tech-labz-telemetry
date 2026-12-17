@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:47:38.752Z",
+  "updatedAt": "2026-12-17T04:06:36.869Z",
   "stats": {
     "commits7d": 363,
     "commits30d": 1449,
@@ -13,10 +13,10 @@
     "linesAdded30d": 395241,
     "linesRemoved30d": 75236,
     "linesPartial": true,
-    "ciRuns7d": 155,
-    "ciPassRate7d": 94,
-    "ciRuns30d": 155,
-    "ciPassRate30d": 94
+    "ciRuns7d": 152,
+    "ciPassRate7d": 93,
+    "ciRuns30d": 152,
+    "ciPassRate30d": 93
   },
   "lastRun": {
     "repo": "yalator-v2",
