@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-18T08:33:20.846Z",
+  "updatedAt": "2026-12-18T08:47:58.377Z",
   "stats": {
-    "commits7d": 331,
+    "commits7d": 330,
     "commits30d": 1430,
     "prsMerged7d": 74,
     "prsMerged30d": 310,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 75126,
-    "linesRemoved7d": 16787,
+    "linesAdded7d": 75090,
+    "linesRemoved7d": 16763,
     "linesAdded30d": 389508,
     "linesRemoved30d": 75980,
     "linesPartial": true,
@@ -19,9 +19,9 @@
     "ciPassRate30d": 88
   },
   "lastRun": {
-    "repo": "yalator-v2",
-    "conclusion": "success",
-    "at": "2026-12-18T08:30:28Z"
+    "repo": "elevate-hub",
+    "conclusion": "cancelled",
+    "at": "2026-12-18T08:46:52Z"
   },
   "perDay": [
     {
@@ -438,6 +438,34 @@
   ],
   "recentRuns": [
     {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-18T08:46:52Z",
+      "secs": 327
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-18T08:42:31Z",
+      "secs": 19
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-18T08:41:58Z",
+      "secs": 804
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-18T08:33:20Z",
+      "secs": 1186
+    },
+    {
       "repo": "yalator-v2",
       "workflow": "Deploy Yalator Backend",
       "conclusion": "success",
@@ -492,34 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-18T07:50:58Z",
       "secs": 411
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-18T07:43:16Z",
-      "secs": 1
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-18T07:39:19Z",
-      "secs": 501
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-18T07:05:30Z",
-      "secs": 927
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-18T06:44:39Z",
-      "secs": 1189
     }
   ],
   "releases": [],
