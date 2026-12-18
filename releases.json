@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-18T12:35:09.156Z",
+  "updatedAt": "2026-12-18T12:47:57.108Z",
   "stats": {
-    "commits7d": 315,
-    "commits30d": 1442,
-    "prsMerged7d": 70,
-    "prsMerged30d": 314,
+    "commits7d": 314,
+    "commits30d": 1431,
+    "prsMerged7d": 69,
+    "prsMerged30d": 313,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 67801,
-    "linesRemoved7d": 15348,
-    "linesAdded30d": 390107,
-    "linesRemoved30d": 75177,
+    "linesAdded7d": 67670,
+    "linesRemoved7d": 15254,
+    "linesAdded30d": 388774,
+    "linesRemoved30d": 74942,
     "linesPartial": true,
-    "ciRuns7d": 157,
-    "ciPassRate7d": 89,
-    "ciRuns30d": 157,
-    "ciPassRate30d": 89
+    "ciRuns7d": 155,
+    "ciPassRate7d": 88,
+    "ciRuns30d": 155,
+    "ciPassRate30d": 88
   },
   "lastRun": {
-    "repo": "yalator-v2",
+    "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-12-18T12:23:31Z"
+    "at": "2026-12-18T12:35:29Z"
   },
   "perDay": [
     {
@@ -213,8 +213,8 @@
     },
     {
       "lang": "Python",
-      "added": 120604,
-      "removed": 16357
+      "added": 119272,
+      "removed": 16122
     },
     {
       "lang": "HTML",
@@ -223,7 +223,7 @@
     },
     {
       "lang": "Other",
-      "added": 26450,
+      "added": 26449,
       "removed": 1337
     },
     {
@@ -308,10 +308,10 @@
       44,
       18,
       25,
-      27,
+      21,
       22,
-      7,
-      31,
+      4,
+      29,
       19,
       13,
       5,
@@ -433,10 +433,17 @@
     },
     {
       "repo": "elevate-hub",
-      "commits": 620
+      "commits": 609
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-18T12:35:29Z",
+      "secs": 1192
+    },
     {
       "repo": "yalator-v2",
       "workflow": "Deploy published staging applications",
@@ -513,13 +520,6 @@
       "conclusion": "skipped",
       "at": "2026-12-18T11:57:01Z",
       "secs": 0
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-18T11:52:44Z",
-      "secs": 18
     }
   ],
   "releases": [],
