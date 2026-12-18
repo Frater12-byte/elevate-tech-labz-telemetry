@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-18T13:17:44.434Z",
+  "updatedAt": "2026-12-18T13:33:32.548Z",
   "stats": {
-    "commits7d": 313,
+    "commits7d": 309,
     "commits30d": 1433,
     "prsMerged7d": 71,
-    "prsMerged30d": 315,
+    "prsMerged30d": 314,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 67880,
-    "linesRemoved7d": 15165,
+    "linesAdded7d": 67695,
+    "linesRemoved7d": 15088,
     "linesAdded30d": 389245,
     "linesRemoved30d": 74960,
     "linesPartial": true,
-    "ciRuns7d": 155,
+    "ciRuns7d": 154,
     "ciPassRate7d": 88,
-    "ciRuns30d": 155,
+    "ciRuns30d": 154,
     "ciPassRate30d": 88
   },
   "lastRun": {
     "repo": "yalator-v2",
-    "conclusion": "success",
-    "at": "2026-12-18T13:17:20Z"
+    "conclusion": "skipped",
+    "at": "2026-12-18T13:28:08Z"
   },
   "perDay": [
     {
@@ -439,6 +439,34 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-18T13:28:08Z",
+      "secs": 1
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-18T13:25:18Z",
+      "secs": 1796
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy published staging applications",
+      "conclusion": "success",
+      "at": "2026-12-18T13:24:00Z",
+      "secs": 398
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-18T13:20:23Z",
+      "secs": 1223
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Publish staging release candidates",
       "conclusion": "success",
       "at": "2026-12-18T13:17:20Z",
@@ -492,34 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-18T12:55:41Z",
       "secs": 19
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-18T12:55:08Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Terraform CI",
-      "conclusion": "success",
-      "at": "2026-12-18T12:54:41Z",
-      "secs": 409
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "failure",
-      "at": "2026-12-18T12:54:24Z",
-      "secs": 881
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-18T12:51:31Z",
-      "secs": 952
     }
   ],
   "releases": [],
