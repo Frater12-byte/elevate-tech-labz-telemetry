@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-18T05:17:54.513Z",
+  "updatedAt": "2026-12-18T05:33:39.690Z",
   "stats": {
-    "commits7d": 341,
+    "commits7d": 339,
     "commits30d": 1433,
     "prsMerged7d": 76,
     "prsMerged30d": 311,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 78797,
-    "linesRemoved7d": 17339,
+    "linesAdded7d": 78271,
+    "linesRemoved7d": 17184,
     "linesAdded30d": 390583,
     "linesRemoved30d": 76043,
     "linesPartial": true,
-    "ciRuns7d": 160,
-    "ciPassRate7d": 89,
-    "ciRuns30d": 160,
-    "ciPassRate30d": 89
+    "ciRuns7d": 161,
+    "ciPassRate7d": 88,
+    "ciRuns30d": 161,
+    "ciPassRate30d": 88
   },
   "lastRun": {
     "repo": "elevate-hub",
-    "conclusion": "success",
-    "at": "2026-12-18T04:54:22Z"
+    "conclusion": "failure",
+    "at": "2026-12-18T05:27:31Z"
   },
   "perDay": [
     {
@@ -440,6 +440,13 @@
     {
       "repo": "elevate-hub",
       "workflow": "CI",
+      "conclusion": "failure",
+      "at": "2026-12-18T05:27:31Z",
+      "secs": 1141
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
       "conclusion": "success",
       "at": "2026-12-18T04:54:22Z",
       "secs": 1151
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-18T00:42:56Z",
       "secs": 953
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-18T00:27:32Z",
-      "secs": 60
     }
   ],
   "releases": [],
