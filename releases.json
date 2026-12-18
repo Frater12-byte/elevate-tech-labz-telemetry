@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-18T05:47:52.227Z",
+  "updatedAt": "2026-12-18T06:09:03.254Z",
   "stats": {
-    "commits7d": 339,
+    "commits7d": 337,
     "commits30d": 1433,
     "prsMerged7d": 76,
     "prsMerged30d": 311,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 78271,
-    "linesRemoved7d": 17184,
+    "linesAdded7d": 77801,
+    "linesRemoved7d": 17033,
     "linesAdded30d": 390583,
     "linesRemoved30d": 76043,
     "linesPartial": true,
     "ciRuns7d": 159,
-    "ciPassRate7d": 88,
+    "ciPassRate7d": 87,
     "ciRuns30d": 159,
-    "ciPassRate30d": 88
+    "ciPassRate30d": 87
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-18T05:44:47Z"
+    "at": "2026-12-18T06:04:11Z"
   },
   "perDay": [
     {
@@ -439,6 +439,27 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-18T06:04:11Z",
+      "secs": 1182
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-18T06:01:59Z",
+      "secs": 413
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "failure",
+      "at": "2026-12-18T05:58:37Z",
+      "secs": 798
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Controlled drain",
       "conclusion": "success",
       "at": "2026-12-18T05:44:47Z",
@@ -499,27 +520,6 @@
       "conclusion": "cancelled",
       "at": "2026-12-18T01:26:40Z",
       "secs": 735
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-18T01:17:17Z",
-      "secs": 1129
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-18T01:14:57Z",
-      "secs": 1166
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-18T00:55:59Z",
-      "secs": 781
     }
   ],
   "releases": [],
