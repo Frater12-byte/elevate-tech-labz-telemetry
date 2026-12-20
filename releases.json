@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-20T07:05:26.635Z",
+  "updatedAt": "2026-12-20T07:17:52.826Z",
   "stats": {
     "commits7d": 295,
-    "commits30d": 1361,
+    "commits30d": 1328,
     "prsMerged7d": 63,
-    "prsMerged30d": 290,
+    "prsMerged30d": 289,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
     "linesAdded7d": 62254,
     "linesRemoved7d": 14824,
-    "linesAdded30d": 362412,
-    "linesRemoved30d": 71688,
+    "linesAdded30d": 357644,
+    "linesRemoved30d": 69201,
     "linesPartial": true,
     "ciRuns7d": 158,
     "ciPassRate7d": 90,
@@ -208,23 +208,23 @@
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 176493,
-      "removed": 37504
+      "added": 175947,
+      "removed": 37482
     },
     {
       "lang": "Python",
-      "added": 116620,
-      "removed": 15858
+      "added": 113364,
+      "removed": 13688
     },
     {
       "lang": "HTML",
-      "added": 31800,
-      "removed": 15669
+      "added": 30860,
+      "removed": 15410
     },
     {
       "lang": "Other",
-      "added": 26465,
-      "removed": 1341
+      "added": 26441,
+      "removed": 1306
     },
     {
       "lang": "Markdown",
@@ -233,8 +233,8 @@
     },
     {
       "lang": "JSON",
-      "added": 4163,
-      "removed": 90
+      "added": 4161,
+      "removed": 89
     },
     {
       "lang": "Shell",
@@ -253,14 +253,14 @@
       0,
       0,
       4,
-      13,
+      9,
       5,
       11,
       12,
-      9,
-      42,
-      27,
-      28,
+      5,
+      41,
+      23,
+      22,
       21,
       1,
       1,
@@ -279,7 +279,7 @@
       0,
       0,
       14,
-      25,
+      20,
       18,
       29,
       42,
@@ -335,9 +335,9 @@
       8,
       16,
       15,
-      14,
-      14,
-      22,
+      13,
+      13,
+      19,
       12,
       8,
       4,
@@ -359,7 +359,7 @@
       7,
       10,
       7,
-      15,
+      11,
       26,
       27,
       16,
@@ -429,11 +429,11 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 768
+      "commits": 766
     },
     {
       "repo": "elevate-hub",
-      "commits": 593
+      "commits": 562
     }
   ],
   "recentRuns": [
