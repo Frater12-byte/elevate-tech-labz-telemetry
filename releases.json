@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-21T11:17:54.698Z",
+  "updatedAt": "2026-12-21T11:33:38.823Z",
   "stats": {
-    "commits7d": 349,
+    "commits7d": 348,
     "commits30d": 1363,
     "prsMerged7d": 63,
     "prsMerged30d": 280,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 80148,
-    "linesRemoved7d": 17984,
+    "linesAdded7d": 79723,
+    "linesRemoved7d": 17946,
     "linesAdded30d": 369532,
     "linesRemoved30d": 71049,
     "linesPartial": true,
-    "ciRuns7d": 149,
+    "ciRuns7d": 153,
     "ciPassRate7d": 88,
-    "ciRuns30d": 149,
+    "ciRuns30d": 153,
     "ciPassRate30d": 88
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-21T11:15:33Z"
+    "at": "2026-12-21T11:30:41Z"
   },
   "perDay": [
     {
@@ -441,6 +441,34 @@
       "repo": "yalator-v2",
       "workflow": "CI",
       "conclusion": "success",
+      "at": "2026-12-21T11:30:41Z",
+      "secs": 1093
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-21T11:28:38Z",
+      "secs": 970
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-21T11:28:05Z",
+      "secs": 891
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-21T11:23:26Z",
+      "secs": 875
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
       "at": "2026-12-21T11:15:33Z",
       "secs": 917
     },
@@ -492,34 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-21T11:00:37Z",
       "secs": 21
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Publish staging release candidates",
-      "conclusion": "success",
-      "at": "2026-12-21T10:57:54Z",
-      "secs": 280
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "failure",
-      "at": "2026-12-21T10:53:39Z",
-      "secs": 902
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-21T10:53:12Z",
-      "secs": 1045
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-21T10:51:25Z",
-      "secs": 1027
     }
   ],
   "releases": [],
