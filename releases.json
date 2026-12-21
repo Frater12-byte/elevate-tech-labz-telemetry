@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:47:48.619Z",
+  "updatedAt": "2026-12-21T16:05:58.513Z",
   "stats": {
     "commits7d": 346,
     "commits30d": 1365,
@@ -14,14 +14,14 @@
     "linesRemoved30d": 71315,
     "linesPartial": true,
     "ciRuns7d": 151,
-    "ciPassRate7d": 87,
+    "ciPassRate7d": 88,
     "ciRuns30d": 151,
-    "ciPassRate30d": 87
+    "ciPassRate30d": 88
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-21T15:46:20Z"
+    "at": "2026-12-21T16:02:59Z"
   },
   "perDay": [
     {
@@ -439,6 +439,20 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-21T16:02:59Z",
+      "secs": 1462
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-21T15:58:00Z",
+      "secs": 957
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "CI",
       "conclusion": "success",
       "at": "2026-12-21T15:46:20Z",
@@ -506,20 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-21T14:06:54Z",
       "secs": 977
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Terraform CI",
-      "conclusion": "success",
-      "at": "2026-12-21T13:57:07Z",
-      "secs": 482
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Deploy Yalator Backend",
-      "conclusion": "success",
-      "at": "2026-12-21T13:51:09Z",
-      "secs": 124
     }
   ],
   "releases": [],
