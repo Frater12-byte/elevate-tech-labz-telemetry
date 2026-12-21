@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-21T16:33:50.682Z",
+  "updatedAt": "2026-12-21T16:47:37.667Z",
   "stats": {
-    "commits7d": 347,
-    "commits30d": 1366,
-    "prsMerged7d": 67,
-    "prsMerged30d": 282,
+    "commits7d": 350,
+    "commits30d": 1369,
+    "prsMerged7d": 68,
+    "prsMerged30d": 283,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 80778,
-    "linesRemoved7d": 18017,
-    "linesAdded30d": 372332,
-    "linesRemoved30d": 71318,
+    "linesAdded7d": 81067,
+    "linesRemoved7d": 18073,
+    "linesAdded30d": 372621,
+    "linesRemoved30d": 71374,
     "linesPartial": true,
-    "ciRuns7d": 149,
+    "ciRuns7d": 145,
     "ciPassRate7d": 88,
-    "ciRuns30d": 149,
+    "ciRuns30d": 145,
     "ciPassRate30d": 88
   },
   "lastRun": {
     "repo": "yalator-v2",
-    "conclusion": "skipped",
-    "at": "2026-12-21T16:29:20Z"
+    "conclusion": "success",
+    "at": "2026-12-21T16:43:18Z"
   },
   "perDay": [
     {
@@ -200,16 +200,16 @@
     },
     {
       "day": "2026-12-21",
-      "commits": 13,
-      "added": 4133,
-      "removed": 328
+      "commits": 16,
+      "added": 4422,
+      "removed": 384
     }
   ],
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 175151,
-      "removed": 37265
+      "added": 175440,
+      "removed": 37321
     },
     {
       "lang": "Python",
@@ -256,10 +256,10 @@
       10,
       5,
       15,
-      15,
-      5,
+      16,
+      6,
       41,
-      24,
+      25,
       23,
       23,
       1,
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 758
+      "commits": 761
     },
     {
       "repo": "elevate-hub",
@@ -437,6 +437,55 @@
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-21T16:43:18Z",
+      "secs": 20
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-21T16:42:21Z",
+      "secs": 1369
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-21T16:39:50Z",
+      "secs": 20
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-21T16:39:46Z",
+      "secs": 171
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-21T16:37:13Z",
+      "secs": 17
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-21T16:37:08Z",
+      "secs": 539
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-21T16:35:32Z",
+      "secs": 960
+    },
     {
       "repo": "yalator-v2",
       "workflow": "Claude Mention",
@@ -471,55 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-21T16:02:59Z",
       "secs": 1462
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-21T15:58:00Z",
-      "secs": 957
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-21T15:46:20Z",
-      "secs": 1014
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Terraform CI",
-      "conclusion": "success",
-      "at": "2026-12-21T15:45:08Z",
-      "secs": 391
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-21T15:37:54Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-21T15:29:43Z",
-      "secs": 17
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-21T15:10:36Z",
-      "secs": 1243
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Deploy published staging applications",
-      "conclusion": "success",
-      "at": "2026-12-21T14:18:14Z",
-      "secs": 398
     }
   ],
   "releases": [],
@@ -554,10 +554,24 @@
     },
     {
       "repo": "yalator-v2",
+      "sha": "4acaf9c",
+      "msg": "fix(b2c): keyboard",
+      "hidden": 59,
+      "at": "2026-12-21T11:08:44Z"
+    },
+    {
+      "repo": "yalator-v2",
       "sha": "72370db",
       "msg": "fix(b2c): never",
       "hidden": 71,
       "at": "2026-12-21T11:00:07Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "6b4611c",
+      "msg": "fix(b2c): send",
+      "hidden": 66,
+      "at": "2026-12-21T09:32:56Z"
     },
     {
       "repo": "elevate-hub",
@@ -565,6 +579,13 @@
       "msg": "fix: Name",
       "hidden": 34,
       "at": "2026-12-21T08:46:09Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "deb780e",
+      "msg": "feat(b2c): windowed",
+      "hidden": 48,
+      "at": "2026-12-21T08:42:27Z"
     },
     {
       "repo": "elevate-hub",
@@ -782,27 +803,6 @@
       "msg": "Price Monitor:",
       "hidden": 25,
       "at": "2026-12-18T12:15:28Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "9b07d8f",
-      "msg": "Reps Hub:",
-      "hidden": 69,
-      "at": "2026-12-18T12:03:21Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "d0acd2d",
-      "msg": "Room mapping:",
-      "hidden": 81,
-      "at": "2026-12-18T12:01:55Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "c8d6897",
-      "msg": "fix: Check",
-      "hidden": 52,
-      "at": "2026-12-18T11:52:07Z"
     }
   ]
 }
