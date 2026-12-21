@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-21T16:47:37.667Z",
+  "updatedAt": "2026-12-21T17:04:52.872Z",
   "stats": {
-    "commits7d": 350,
-    "commits30d": 1369,
-    "prsMerged7d": 68,
-    "prsMerged30d": 283,
+    "commits7d": 374,
+    "commits30d": 1393,
+    "prsMerged7d": 70,
+    "prsMerged30d": 285,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 81067,
-    "linesRemoved7d": 18073,
-    "linesAdded30d": 372621,
-    "linesRemoved30d": 71374,
+    "linesAdded7d": 86214,
+    "linesRemoved7d": 18976,
+    "linesAdded30d": 377768,
+    "linesRemoved30d": 72277,
     "linesPartial": true,
-    "ciRuns7d": 145,
-    "ciPassRate7d": 88,
-    "ciRuns30d": 145,
-    "ciPassRate30d": 88
+    "ciRuns7d": 146,
+    "ciPassRate7d": 89,
+    "ciRuns30d": 146,
+    "ciPassRate30d": 89
   },
   "lastRun": {
-    "repo": "yalator-v2",
+    "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-12-21T16:43:18Z"
+    "at": "2026-12-21T17:03:37Z"
   },
   "perDay": [
     {
@@ -200,16 +200,16 @@
     },
     {
       "day": "2026-12-21",
-      "commits": 16,
-      "added": 4422,
-      "removed": 384
+      "commits": 40,
+      "added": 9569,
+      "removed": 1287
     }
   ],
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 175440,
-      "removed": 37321
+      "added": 180495,
+      "removed": 38178
     },
     {
       "lang": "Python",
@@ -223,13 +223,13 @@
     },
     {
       "lang": "Other",
-      "added": 27752,
+      "added": 27797,
       "removed": 1208
     },
     {
       "lang": "Markdown",
-      "added": 5134,
-      "removed": 974
+      "added": 5181,
+      "removed": 1020
     },
     {
       "lang": "JSON",
@@ -257,15 +257,15 @@
       5,
       15,
       16,
-      6,
-      41,
-      25,
+      17,
+      47,
+      27,
       23,
       23,
       1,
+      3,
+      3,
       2,
-      0,
-      1,
       0,
       2
     ],
@@ -429,14 +429,56 @@
   "byRepo": [
     {
       "repo": "yalator-v2",
-      "commits": 761
+      "commits": 784
     },
     {
       "repo": "elevate-hub",
-      "commits": 608
+      "commits": 609
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-21T17:03:37Z",
+      "secs": 1057
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-21T17:02:41Z",
+      "secs": 1183
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-21T17:01:44Z",
+      "secs": 886
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-21T16:59:29Z",
+      "secs": 991
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-21T16:57:16Z",
+      "secs": 20
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-21T16:56:20Z",
+      "secs": 1010
+    },
     {
       "repo": "yalator-v2",
       "workflow": "Controlled drain",
@@ -478,58 +520,51 @@
       "conclusion": "cancelled",
       "at": "2026-12-21T16:37:08Z",
       "secs": 539
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Deploy Yalator Backend",
-      "conclusion": "success",
-      "at": "2026-12-21T16:35:32Z",
-      "secs": 960
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-21T16:29:20Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-21T16:28:30Z",
-      "secs": 21
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Terraform CI",
-      "conclusion": "success",
-      "at": "2026-12-21T16:27:42Z",
-      "secs": 490
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-21T16:17:15Z",
-      "secs": 1186
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-21T16:02:59Z",
-      "secs": 1462
     }
   ],
   "releases": [],
   "commits": [
+    {
+      "repo": "elevate-hub",
+      "sha": "3422439",
+      "msg": "Drop the",
+      "hidden": 55,
+      "at": "2026-12-21T17:04:06Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "00faf05",
+      "msg": "fix(b2c): judge",
+      "hidden": 52,
+      "at": "2026-12-21T16:39:22Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "f3f79bf",
+      "msg": "fix(collections): a",
+      "hidden": 49,
+      "at": "2026-12-21T16:36:48Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "8e7ddae",
+      "msg": "feat(collections): reveal-on-click",
+      "hidden": 39,
+      "at": "2026-12-21T16:28:01Z"
+    },
     {
       "repo": "yalator-v2",
       "sha": "8ac2c96",
       "msg": "docs(infra): record",
       "hidden": 80,
       "at": "2026-12-21T15:38:20Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "ec3c235",
+      "msg": "fix(b2c): honest",
+      "hidden": 57,
+      "at": "2026-12-21T15:29:11Z"
     },
     {
       "repo": "elevate-hub",
@@ -554,10 +589,24 @@
     },
     {
       "repo": "yalator-v2",
+      "sha": "311e6a9",
+      "msg": "fix: #1633",
+      "hidden": 121,
+      "at": "2026-12-21T11:13:06Z"
+    },
+    {
+      "repo": "yalator-v2",
       "sha": "4acaf9c",
       "msg": "fix(b2c): keyboard",
       "hidden": 59,
       "at": "2026-12-21T11:08:44Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "dab1bb6",
+      "msg": "feat(b2c): tagged",
+      "hidden": 41,
+      "at": "2026-12-21T11:05:57Z"
     },
     {
       "repo": "yalator-v2",
@@ -568,10 +617,129 @@
     },
     {
       "repo": "yalator-v2",
+      "sha": "08c43bc",
+      "msg": "fix(admin): re-choosing",
+      "hidden": 40,
+      "at": "2026-12-21T10:34:11Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "6ce219a",
+      "msg": "feat: collection",
+      "hidden": 66,
+      "at": "2026-12-21T10:27:40Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "a29ce84",
+      "msg": "fix(b2c): ended",
+      "hidden": 71,
+      "at": "2026-12-21T10:24:31Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "1d4d6bd",
+      "msg": "feat: collections",
+      "hidden": 89,
+      "at": "2026-12-21T10:16:30Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "3c6632d",
+      "msg": "fix(b2c): text-ruled",
+      "hidden": 67,
+      "at": "2026-12-21T10:08:35Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "f478b0f",
+      "msg": "fix(admin): read",
+      "hidden": 75,
+      "at": "2026-12-21T10:01:40Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "a778c77",
+      "msg": "chore: keep",
+      "hidden": 77,
+      "at": "2026-12-21T09:50:20Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "c508d7c",
+      "msg": "feat(admin): collections",
+      "hidden": 68,
+      "at": "2026-12-21T09:46:29Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "0d684e5",
+      "msg": "chore(admin): drop",
+      "hidden": 29,
+      "at": "2026-12-21T09:43:51Z"
+    },
+    {
+      "repo": "yalator-v2",
       "sha": "6b4611c",
       "msg": "fix(b2c): send",
       "hidden": 66,
       "at": "2026-12-21T09:32:56Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "5ab5611",
+      "msg": "feat(admin): collection",
+      "hidden": 54,
+      "at": "2026-12-21T09:29:56Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "8704194",
+      "msg": "feat(b2c): collection",
+      "hidden": 65,
+      "at": "2026-12-21T09:29:16Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "64a4619",
+      "msg": "feat(b2c): collection",
+      "hidden": 56,
+      "at": "2026-12-21T09:28:14Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "b136048",
+      "msg": "feat: collection",
+      "hidden": 75,
+      "at": "2026-12-21T09:27:31Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "4b0fd24",
+      "msg": "feat(b2c): collection",
+      "hidden": 80,
+      "at": "2026-12-21T09:19:08Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "a1e049a",
+      "msg": "feat(b2c): collection",
+      "hidden": 67,
+      "at": "2026-12-21T09:16:53Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "5a710d3",
+      "msg": "feat(b2c): collection",
+      "hidden": 64,
+      "at": "2026-12-21T09:13:38Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "9123d01",
+      "msg": "feat(b2c): collection",
+      "hidden": 40,
+      "at": "2026-12-21T09:05:55Z"
     },
     {
       "repo": "elevate-hub",
@@ -635,174 +803,6 @@
       "msg": "Reps Hub:",
       "hidden": 72,
       "at": "2026-12-21T05:14:59Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "628ef95",
-      "msg": "Content review:",
-      "hidden": 45,
-      "at": "2026-12-20T17:13:07Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "15203ac",
-      "msg": "Price Monitor:",
-      "hidden": 86,
-      "at": "2026-12-20T05:59:12Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "a1bd1dc",
-      "msg": "Price Monitor:",
-      "hidden": 90,
-      "at": "2026-12-20T05:50:03Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "78ba4f6",
-      "msg": "test(b2c): the",
-      "hidden": 49,
-      "at": "2026-12-20T03:54:24Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "992ec5a",
-      "msg": "fix(b2c): card",
-      "hidden": 68,
-      "at": "2026-12-20T03:32:13Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "f10a8e5",
-      "msg": "feat(b2c): group-priced",
-      "hidden": 30,
-      "at": "2026-12-20T03:27:50Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "66f4935",
-      "msg": "fix(b2c,mobile): group",
-      "hidden": 33,
-      "at": "2026-12-19T16:42:45Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "43212f4",
-      "msg": "Price Monitor:",
-      "hidden": 95,
-      "at": "2026-12-19T10:38:52Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "dc0ff10",
-      "msg": "Price Monitor:",
-      "hidden": 68,
-      "at": "2026-12-19T10:15:49Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "e263ecc",
-      "msg": "Price Monitor:",
-      "hidden": 102,
-      "at": "2026-12-19T09:11:04Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "a369c3e",
-      "msg": "fix(shared-utils): Instagram",
-      "hidden": 27,
-      "at": "2026-12-19T06:29:23Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "0ef2a7d",
-      "msg": "docs(infra): drop",
-      "hidden": 59,
-      "at": "2026-12-18T23:23:18Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "9bacd84",
-      "msg": "Price Monitor:",
-      "hidden": 22,
-      "at": "2026-12-18T23:09:51Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "0c839f3",
-      "msg": "docs(infra): bound",
-      "hidden": 75,
-      "at": "2026-12-18T22:09:06Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "d2a2b2d",
-      "msg": "fix(infra): pin",
-      "hidden": 70,
-      "at": "2026-12-18T21:28:43Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "ab62bb0",
-      "msg": "feat(infra): point",
-      "hidden": 51,
-      "at": "2026-12-18T21:02:24Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "82193e6",
-      "msg": "Room mapping:",
-      "hidden": 86,
-      "at": "2026-12-18T15:37:40Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "de03394",
-      "msg": "Price Monitor:",
-      "hidden": 72,
-      "at": "2026-12-18T12:59:51Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "4577971",
-      "msg": "Tests: give",
-      "hidden": 60,
-      "at": "2026-12-18T12:55:38Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "46f487c",
-      "msg": "Reps Hub:",
-      "hidden": 69,
-      "at": "2026-12-18T12:50:21Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "6b479c3",
-      "msg": "Price Monitor:",
-      "hidden": 75,
-      "at": "2026-12-18T12:39:34Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "960b7de",
-      "msg": "Tests: release",
-      "hidden": 62,
-      "at": "2026-12-18T12:35:31Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "d2d3bf1",
-      "msg": "feat: Filter",
-      "hidden": 71,
-      "at": "2026-12-18T12:34:45Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "e021961",
-      "msg": "Price Monitor:",
-      "hidden": 25,
-      "at": "2026-12-18T12:15:28Z"
     }
   ]
 }
