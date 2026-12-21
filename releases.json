@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-21T15:05:30.824Z",
+  "updatedAt": "2026-12-21T15:18:32.572Z",
   "stats": {
-    "commits7d": 347,
+    "commits7d": 346,
     "commits30d": 1365,
     "prsMerged7d": 66,
     "prsMerged30d": 283,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 80906,
-    "linesRemoved7d": 18048,
+    "linesAdded7d": 80716,
+    "linesRemoved7d": 18014,
     "linesAdded30d": 372270,
     "linesRemoved30d": 71315,
     "linesPartial": true,
-    "ciRuns7d": 153,
+    "ciRuns7d": 154,
     "ciPassRate7d": 87,
-    "ciRuns30d": 153,
+    "ciRuns30d": 154,
     "ciPassRate30d": 87
   },
   "lastRun": {
-    "repo": "yalator-v2",
+    "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-12-21T14:18:14Z"
+    "at": "2026-12-21T15:10:36Z"
   },
   "perDay": [
     {
@@ -438,6 +438,13 @@
   ],
   "recentRuns": [
     {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-21T15:10:36Z",
+      "secs": 1243
+    },
+    {
       "repo": "yalator-v2",
       "workflow": "Deploy published staging applications",
       "conclusion": "success",
@@ -513,13 +520,6 @@
       "conclusion": "skipped",
       "at": "2026-12-21T13:48:31Z",
       "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-21T13:45:03Z",
-      "secs": 1143
     }
   ],
   "releases": [],
