@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-22T13:18:30.978Z",
+  "updatedAt": "2026-12-22T13:33:47.564Z",
   "stats": {
-    "commits7d": 337,
+    "commits7d": 331,
     "commits30d": 1383,
     "prsMerged7d": 66,
     "prsMerged30d": 279,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 73036,
-    "linesRemoved7d": 14660,
+    "linesAdded7d": 72230,
+    "linesRemoved7d": 14051,
     "linesAdded30d": 378361,
     "linesRemoved30d": 71760,
     "linesPartial": true,
-    "ciRuns7d": 144,
-    "ciPassRate7d": 90,
-    "ciRuns30d": 144,
-    "ciPassRate30d": 90
+    "ciRuns7d": 139,
+    "ciPassRate7d": 89,
+    "ciRuns30d": 139,
+    "ciPassRate30d": 89
   },
   "lastRun": {
     "repo": "yalator-v2",
-    "conclusion": "success",
-    "at": "2026-12-22T13:16:40Z"
+    "conclusion": "cancelled",
+    "at": "2026-12-22T13:30:40Z"
   },
   "perDay": [
     {
@@ -439,6 +439,69 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-22T13:30:40Z",
+      "secs": 866
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-22T13:30:39Z",
+      "secs": 18
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-22T13:30:39Z",
+      "secs": 21
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-22T13:30:36Z",
+      "secs": 865
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "cancelled",
+      "at": "2026-12-22T13:30:33Z",
+      "secs": 862
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-22T13:30:28Z",
+      "secs": 855
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-22T13:28:52Z",
+      "secs": 1
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-22T13:23:21Z",
+      "secs": 1187
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-22T13:20:22Z",
+      "secs": 1073
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Controlled drain",
       "conclusion": "success",
       "at": "2026-12-22T13:16:40Z",
@@ -457,69 +520,6 @@
       "conclusion": "cancelled",
       "at": "2026-12-22T13:16:28Z",
       "secs": 1240
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-22T13:16:04Z",
-      "secs": 1216
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-22T13:15:09Z",
-      "secs": 1157
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-22T13:13:38Z",
-      "secs": 1065
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-22T13:12:51Z",
-      "secs": 1
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-22T13:10:46Z",
-      "secs": 912
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-22T12:58:40Z",
-      "secs": 1
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-22T12:56:14Z",
-      "secs": 21
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-22T12:56:10Z",
-      "secs": 18
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "cancelled",
-      "at": "2026-12-22T12:56:06Z",
-      "secs": 1348
     }
   ],
   "releases": [],
