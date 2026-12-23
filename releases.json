@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-23T09:19:07.595Z",
+  "updatedAt": "2026-12-23T09:33:41.220Z",
   "stats": {
-    "commits7d": 254,
+    "commits7d": 250,
     "commits30d": 1401,
-    "prsMerged7d": 71,
+    "prsMerged7d": 70,
     "prsMerged30d": 287,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 72344,
-    "linesRemoved7d": 10336,
+    "linesAdded7d": 72083,
+    "linesRemoved7d": 10302,
     "linesAdded30d": 390510,
     "linesRemoved30d": 72882,
     "linesPartial": true,
-    "ciRuns7d": 155,
+    "ciRuns7d": 154,
     "ciPassRate7d": 93,
-    "ciRuns30d": 155,
+    "ciRuns30d": 154,
     "ciPassRate30d": 93
   },
   "lastRun": {
