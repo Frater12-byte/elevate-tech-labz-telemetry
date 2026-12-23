@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-23T07:48:03.335Z",
+  "updatedAt": "2026-12-23T08:07:32.658Z",
   "stats": {
-    "commits7d": 275,
+    "commits7d": 267,
     "commits30d": 1398,
     "prsMerged7d": 73,
     "prsMerged30d": 286,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 69894,
-    "linesRemoved7d": 11271,
+    "linesAdded7d": 69197,
+    "linesRemoved7d": 10580,
     "linesAdded30d": 384748,
     "linesRemoved30d": 72681,
     "linesPartial": true,
-    "ciRuns7d": 151,
+    "ciRuns7d": 154,
     "ciPassRate7d": 92,
-    "ciRuns30d": 151,
+    "ciRuns30d": 154,
     "ciPassRate30d": 92
   },
   "lastRun": {
-    "repo": "yalator-v2",
-    "conclusion": "skipped",
-    "at": "2026-12-23T07:43:11Z"
+    "repo": "elevate-hub",
+    "conclusion": "success",
+    "at": "2026-12-23T08:03:48Z"
   },
   "perDay": [
     {
@@ -438,6 +438,27 @@
   ],
   "recentRuns": [
     {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-23T08:03:48Z",
+      "secs": 1003
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-23T07:48:55Z",
+      "secs": 1183
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-23T07:48:54Z",
+      "secs": 1218
+    },
+    {
       "repo": "yalator-v2",
       "workflow": "Claude Mention",
       "conclusion": "skipped",
@@ -499,27 +520,6 @@
       "conclusion": "failure",
       "at": "2026-12-23T04:34:29Z",
       "secs": 1019
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-23T01:55:48Z",
-      "secs": 1036
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-23T01:38:53Z",
-      "secs": 21
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-23T01:14:40Z",
-      "secs": 778
     }
   ],
   "releases": [],
