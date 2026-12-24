@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-24T08:47:47.117Z",
+  "updatedAt": "2026-12-24T09:06:13.719Z",
   "stats": {
-    "commits7d": 268,
+    "commits7d": 267,
     "commits30d": 1397,
     "prsMerged7d": 67,
     "prsMerged30d": 290,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 83745,
-    "linesRemoved7d": 11773,
+    "linesAdded7d": 83533,
+    "linesRemoved7d": 11725,
     "linesAdded30d": 397236,
     "linesRemoved30d": 72648,
     "linesPartial": true,
-    "ciRuns7d": 161,
+    "ciRuns7d": 164,
     "ciPassRate7d": 96,
-    "ciRuns30d": 161,
+    "ciRuns30d": 164,
     "ciPassRate30d": 96
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-24T08:44:44Z"
+    "at": "2026-12-24T08:55:35Z"
   },
   "perDay": [
     {
@@ -439,6 +439,27 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "Deploy published staging applications",
+      "conclusion": "success",
+      "at": "2026-12-24T08:55:35Z",
+      "secs": 649
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-24T08:53:34Z",
+      "secs": 1254
+    },
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-24T08:52:46Z",
+      "secs": 1294
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Publish staging release candidates",
       "conclusion": "success",
       "at": "2026-12-24T08:44:44Z",
@@ -499,27 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-24T08:10:56Z",
       "secs": 973
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Claude Mention",
-      "conclusion": "skipped",
-      "at": "2026-12-24T08:07:50Z",
-      "secs": 1
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-24T07:56:32Z",
-      "secs": 143
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-24T07:56:14Z",
-      "secs": 6
     }
   ],
   "releases": [],
