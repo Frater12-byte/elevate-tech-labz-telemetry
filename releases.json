@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-24T13:05:40.213Z",
+  "updatedAt": "2026-12-24T13:17:59.406Z",
   "stats": {
     "commits7d": 263,
-    "commits30d": 1314,
+    "commits30d": 1310,
     "prsMerged7d": 68,
-    "prsMerged30d": 288,
+    "prsMerged30d": 287,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
     "linesAdded7d": 81341,
     "linesRemoved7d": 11399,
-    "linesAdded30d": 371533,
-    "linesRemoved30d": 65585,
+    "linesAdded30d": 370597,
+    "linesRemoved30d": 65206,
     "linesPartial": true,
-    "ciRuns7d": 166,
+    "ciRuns7d": 167,
     "ciPassRate7d": 96,
-    "ciRuns30d": 166,
+    "ciRuns30d": 167,
     "ciPassRate30d": 96
   },
   "lastRun": {
     "repo": "elevate-hub",
     "conclusion": "success",
-    "at": "2026-12-24T12:50:30Z"
+    "at": "2026-12-24T13:17:41Z"
   },
   "perDay": [
     {
@@ -208,8 +208,8 @@
   "languages": [
     {
       "lang": "TypeScript",
-      "added": 149841,
-      "removed": 29178
+      "added": 148910,
+      "removed": 28799
     },
     {
       "lang": "Python",
@@ -223,7 +223,7 @@
     },
     {
       "lang": "Other",
-      "added": 28602,
+      "added": 28597,
       "removed": 1253
     },
     {
@@ -287,7 +287,7 @@
       34,
       15,
       25,
-      59,
+      55,
       31,
       6,
       5,
@@ -428,15 +428,22 @@
   ],
   "byRepo": [
     {
-      "repo": "yalator-v2",
-      "commits": 658
-    },
-    {
       "repo": "elevate-hub",
       "commits": 656
+    },
+    {
+      "repo": "yalator-v2",
+      "commits": 654
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "Deploy",
+      "conclusion": "success",
+      "at": "2026-12-24T13:17:41Z",
+      "secs": 915
+    },
     {
       "repo": "elevate-hub",
       "workflow": "Deploy",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-24T10:44:58Z",
       "secs": 1227
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Deploy production release",
-      "conclusion": "success",
-      "at": "2026-12-24T10:37:13Z",
-      "secs": 1563
     }
   ],
   "releases": [],
