@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-24T09:18:26.341Z",
+  "updatedAt": "2026-12-24T09:33:39.925Z",
   "stats": {
-    "commits7d": 267,
+    "commits7d": 266,
     "commits30d": 1397,
     "prsMerged7d": 67,
     "prsMerged30d": 290,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 83533,
-    "linesRemoved7d": 11725,
+    "linesAdded7d": 83495,
+    "linesRemoved7d": 11709,
     "linesAdded30d": 397236,
     "linesRemoved30d": 72648,
     "linesPartial": true,
-    "ciRuns7d": 161,
+    "ciRuns7d": 163,
     "ciPassRate7d": 96,
-    "ciRuns30d": 161,
+    "ciRuns30d": 163,
     "ciPassRate30d": 96
   },
   "lastRun": {
     "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-24T09:16:47Z"
+    "at": "2026-12-24T09:27:25Z"
   },
   "perDay": [
     {
@@ -439,6 +439,34 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-24T09:27:25Z",
+      "secs": 1227
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy published staging applications",
+      "conclusion": "success",
+      "at": "2026-12-24T09:25:52Z",
+      "secs": 30
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Publish staging release candidates",
+      "conclusion": "success",
+      "at": "2026-12-24T09:25:20Z",
+      "secs": 38
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-24T09:24:39Z",
+      "secs": 1061
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Terraform CI",
       "conclusion": "success",
       "at": "2026-12-24T09:16:47Z",
@@ -492,34 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-24T08:38:02Z",
       "secs": 967
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-24T08:31:41Z",
-      "secs": 657
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-24T08:22:17Z",
-      "secs": 22
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-24T08:21:02Z",
-      "secs": 45
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-24T08:19:47Z",
-      "secs": 1414
     }
   ],
   "releases": [],
