@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T07:06:05.077Z",
+  "updatedAt": "2026-12-25T07:18:28.075Z",
   "stats": {
     "commits7d": 224,
-    "commits30d": 1266,
+    "commits30d": 1262,
     "prsMerged7d": 63,
     "prsMerged30d": 277,
     "releases30d": 0,
@@ -10,18 +10,18 @@
     "activeRepos30d": 2,
     "linesAdded7d": 63789,
     "linesRemoved7d": 8797,
-    "linesAdded30d": 360320,
-    "linesRemoved30d": 63892,
+    "linesAdded30d": 358942,
+    "linesRemoved30d": 63764,
     "linesPartial": true,
-    "ciRuns7d": 166,
+    "ciRuns7d": 164,
     "ciPassRate7d": 96,
-    "ciRuns30d": 166,
+    "ciRuns30d": 164,
     "ciPassRate30d": 96
   },
   "lastRun": {
-    "repo": "yalator-v2",
-    "conclusion": "success",
-    "at": "2026-12-25T06:07:00Z"
+    "repo": "elevate-hub",
+    "conclusion": "cancelled",
+    "at": "2026-12-25T07:17:33Z"
   },
   "perDay": [
     {
@@ -213,8 +213,8 @@
     },
     {
       "lang": "TypeScript",
-      "added": 140023,
-      "removed": 28065
+      "added": 138655,
+      "removed": 27938
     },
     {
       "lang": "HTML",
@@ -228,12 +228,12 @@
     },
     {
       "lang": "JSON",
-      "added": 6197,
-      "removed": 75
+      "added": 6195,
+      "removed": 74
     },
     {
       "lang": "Markdown",
-      "added": 5435,
+      "added": 5427,
       "removed": 1187
     },
     {
@@ -307,7 +307,7 @@
       5,
       36,
       19,
-      27,
+      23,
       30,
       25,
       11,
@@ -433,10 +433,17 @@
     },
     {
       "repo": "yalator-v2",
-      "commits": 612
+      "commits": 608
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-25T07:17:33Z",
+      "secs": 154
+    },
     {
       "repo": "yalator-v2",
       "workflow": "CI",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-24T12:09:48Z",
       "secs": 840
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-24T12:07:08Z",
-      "secs": 1221
     }
   ],
   "releases": [],
