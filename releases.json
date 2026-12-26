@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-26T12:33:32.642Z",
+  "updatedAt": "2026-12-26T12:47:54.945Z",
   "stats": {
     "commits7d": 173,
     "commits30d": 1194,
     "prsMerged7d": 52,
-    "prsMerged30d": 257,
+    "prsMerged30d": 256,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
     "linesAdded7d": 56873,
     "linesRemoved7d": 6957,
-    "linesAdded30d": 337309,
-    "linesRemoved30d": 53743,
+    "linesAdded30d": 337226,
+    "linesRemoved30d": 53742,
     "linesPartial": true,
     "ciRuns7d": 165,
     "ciPassRate7d": 96,
@@ -208,8 +208,8 @@
   "languages": [
     {
       "lang": "Python",
-      "added": 134199,
-      "removed": 12629
+      "added": 134116,
+      "removed": 12628
     },
     {
       "lang": "TypeScript",
