@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T12:34:51.258Z",
+  "updatedAt": "2026-12-27T12:47:48.281Z",
   "stats": {
     "commits7d": 167,
-    "commits30d": 1113,
+    "commits30d": 1107,
     "prsMerged7d": 49,
     "prsMerged30d": 225,
     "releases30d": 0,
@@ -10,8 +10,8 @@
     "activeRepos30d": 2,
     "linesAdded7d": 56619,
     "linesRemoved7d": 6919,
-    "linesAdded30d": 315802,
-    "linesRemoved30d": 48957,
+    "linesAdded30d": 313393,
+    "linesRemoved30d": 48789,
     "linesPartial": true,
     "ciRuns7d": 165,
     "ciPassRate7d": 96,
@@ -208,23 +208,23 @@
   "languages": [
     {
       "lang": "Python",
-      "added": 131931,
-      "removed": 12297
+      "added": 129983,
+      "removed": 12152
     },
     {
       "lang": "TypeScript",
-      "added": 111305,
-      "removed": 21819
+      "added": 111213,
+      "removed": 21815
     },
     {
       "lang": "HTML",
-      "added": 31558,
-      "removed": 11965
+      "added": 31190,
+      "removed": 11947
     },
     {
       "lang": "Other",
-      "added": 27686,
-      "removed": 1211
+      "added": 27685,
+      "removed": 1210
     },
     {
       "lang": "JSON",
@@ -341,7 +341,7 @@
       11,
       8,
       1,
-      3,
+      1,
       6,
       4,
       1,
@@ -357,14 +357,14 @@
       0,
       0,
       0,
-      11,
+      10,
       8,
       7,
       25,
       23,
       10,
       17,
-      30,
+      27,
       11,
       4,
       5,
@@ -429,11 +429,11 @@
   "byRepo": [
     {
       "repo": "elevate-hub",
-      "commits": 613
+      "commits": 608
     },
     {
       "repo": "yalator-v2",
-      "commits": 500
+      "commits": 499
     }
   ],
   "recentRuns": [
