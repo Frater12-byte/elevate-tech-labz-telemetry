@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-28T07:15:18.619Z",
+  "updatedAt": "2026-12-28T07:26:44.902Z",
   "stats": {
-    "commits7d": 170,
+    "commits7d": 169,
     "commits30d": 1100,
     "prsMerged7d": 49,
     "prsMerged30d": 218,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 57111,
-    "linesRemoved7d": 7093,
+    "linesAdded7d": 56900,
+    "linesRemoved7d": 7089,
     "linesAdded30d": 310696,
     "linesRemoved30d": 48351,
     "linesPartial": true,
-    "ciRuns7d": 159,
+    "ciRuns7d": 161,
     "ciPassRate7d": 96,
-    "ciRuns30d": 159,
+    "ciRuns30d": 161,
     "ciPassRate30d": 96
   },
   "lastRun": {
-    "repo": "elevate-hub",
+    "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-28T07:05:45Z"
+    "at": "2026-12-28T07:21:37Z"
   },
   "perDay": [
     {
@@ -438,6 +438,41 @@
   ],
   "recentRuns": [
     {
+      "repo": "yalator-v2",
+      "workflow": "Publish staging release candidates",
+      "conclusion": "success",
+      "at": "2026-12-28T07:21:37Z",
+      "secs": 215
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Publish staging release candidates",
+      "conclusion": "success",
+      "at": "2026-12-28T07:21:21Z",
+      "secs": 206
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy Yalator Backend",
+      "conclusion": "success",
+      "at": "2026-12-28T07:20:00Z",
+      "secs": 1275
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-28T07:18:00Z",
+      "secs": 1155
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-28T07:17:53Z",
+      "secs": 1152
+    },
+    {
       "repo": "elevate-hub",
       "workflow": "CI",
       "conclusion": "success",
@@ -485,41 +520,6 @@
       "conclusion": "cancelled",
       "at": "2026-12-28T04:35:34Z",
       "secs": 427
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-28T04:28:58Z",
-      "secs": 72
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-26T11:47:06Z",
-      "secs": 805
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-26T10:41:30Z",
-      "secs": 1236
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-26T05:43:13Z",
-      "secs": 1167
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-26T05:24:15Z",
-      "secs": 255
     }
   ],
   "releases": [],
