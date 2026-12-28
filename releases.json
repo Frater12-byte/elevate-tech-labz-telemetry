@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-28T11:48:02.243Z",
+  "updatedAt": "2026-12-28T12:07:52.665Z",
   "stats": {
-    "commits7d": 141,
+    "commits7d": 135,
     "commits30d": 1103,
     "prsMerged7d": 47,
     "prsMerged30d": 220,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 56140,
-    "linesRemoved7d": 6423,
+    "linesAdded7d": 52544,
+    "linesRemoved7d": 6235,
     "linesAdded30d": 318472,
     "linesRemoved30d": 48475,
     "linesPartial": true,
-    "ciRuns7d": 168,
+    "ciRuns7d": 167,
     "ciPassRate7d": 96,
-    "ciRuns30d": 168,
+    "ciRuns30d": 167,
     "ciPassRate30d": 96
   },
   "lastRun": {
-    "repo": "elevate-hub",
+    "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-28T11:38:49Z"
+    "at": "2026-12-28T11:48:45Z"
   },
   "perDay": [
     {
@@ -438,6 +438,13 @@
   ],
   "recentRuns": [
     {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-28T11:48:45Z",
+      "secs": 1041
+    },
+    {
       "repo": "elevate-hub",
       "workflow": "CI",
       "conclusion": "success",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-28T11:09:02Z",
       "secs": 18
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-28T10:09:53Z",
-      "secs": 1517
     }
   ],
   "releases": [],
