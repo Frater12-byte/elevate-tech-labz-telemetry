@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-29T12:07:50.954Z",
+  "updatedAt": "2026-12-29T12:23:26.024Z",
   "stats": {
-    "commits7d": 200,
+    "commits7d": 197,
     "commits30d": 1177,
     "prsMerged7d": 52,
     "prsMerged30d": 238,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 72561,
-    "linesRemoved7d": 11426,
+    "linesAdded7d": 71937,
+    "linesRemoved7d": 11380,
     "linesAdded30d": 331633,
     "linesRemoved30d": 54013,
     "linesPartial": true,
@@ -20,8 +20,8 @@
   },
   "lastRun": {
     "repo": "yalator-v2",
-    "conclusion": "skipped",
-    "at": "2026-12-29T12:06:53Z"
+    "conclusion": "success",
+    "at": "2026-12-29T12:17:07Z"
   },
   "perDay": [
     {
@@ -439,6 +439,27 @@
   "recentRuns": [
     {
       "repo": "yalator-v2",
+      "workflow": "Publish production release candidates",
+      "conclusion": "success",
+      "at": "2026-12-29T12:17:07Z",
+      "secs": 284
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Terraform CI",
+      "conclusion": "success",
+      "at": "2026-12-29T12:16:08Z",
+      "secs": 591
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "success",
+      "at": "2026-12-29T12:12:01Z",
+      "secs": 256
+    },
+    {
+      "repo": "yalator-v2",
       "workflow": "Claude Mention",
       "conclusion": "skipped",
       "at": "2026-12-29T12:06:53Z",
@@ -450,20 +471,6 @@
       "conclusion": "success",
       "at": "2026-12-29T12:02:11Z",
       "secs": 1262
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Publish production release candidates",
-      "conclusion": "success",
-      "at": "2026-12-29T11:59:33Z",
-      "secs": 1104
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "failure",
-      "at": "2026-12-29T11:59:03Z",
-      "secs": 1074
     },
     {
       "repo": "elevate-hub",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-29T11:11:46Z",
       "secs": 375
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-29T10:56:36Z",
-      "secs": 1179
     }
   ],
   "releases": [],
