@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-29T11:05:44.186Z",
+  "updatedAt": "2026-12-29T11:17:51.464Z",
   "stats": {
-    "commits7d": 196,
-    "commits30d": 1170,
-    "prsMerged7d": 50,
-    "prsMerged30d": 235,
+    "commits7d": 198,
+    "commits30d": 1172,
+    "prsMerged7d": 51,
+    "prsMerged30d": 236,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 71586,
-    "linesRemoved7d": 11135,
-    "linesAdded30d": 328985,
-    "linesRemoved30d": 53666,
+    "linesAdded7d": 71392,
+    "linesRemoved7d": 11117,
+    "linesAdded30d": 328796,
+    "linesRemoved30d": 53620,
     "linesPartial": true,
-    "ciRuns7d": 161,
+    "ciRuns7d": 160,
     "ciPassRate7d": 99,
-    "ciRuns30d": 161,
+    "ciRuns30d": 160,
     "ciPassRate30d": 99
   },
   "lastRun": {
-    "repo": "elevate-hub",
+    "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-29T10:56:36Z"
+    "at": "2026-12-29T11:11:46Z"
   },
   "perDay": [
     {
@@ -200,16 +200,16 @@
     },
     {
       "day": "2026-12-29",
-      "commits": 26,
-      "added": 3125,
-      "removed": 773
+      "commits": 29,
+      "added": 3223,
+      "removed": 787
     }
   ],
   "languages": [
     {
       "lang": "Python",
-      "added": 134093,
-      "removed": 13577
+      "added": 133948,
+      "removed": 13551
     },
     {
       "lang": "TypeScript",
@@ -218,8 +218,8 @@
     },
     {
       "lang": "HTML",
-      "added": 30055,
-      "removed": 14166
+      "added": 30011,
+      "removed": 14146
     },
     {
       "lang": "Other",
@@ -279,11 +279,11 @@
       0,
       0,
       11,
-      24,
+      25,
       7,
-      32,
+      33,
       29,
-      21,
+      22,
       34,
       15,
       25,
@@ -415,7 +415,7 @@
       2,
       0,
       3,
-      1,
+      0,
       1,
       0,
       0,
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "elevate-hub",
-      "commits": 653
+      "commits": 655
     },
     {
       "repo": "yalator-v2",
@@ -437,6 +437,13 @@
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Deploy published staging applications",
+      "conclusion": "success",
+      "at": "2026-12-29T11:11:46Z",
+      "secs": 375
+    },
     {
       "repo": "elevate-hub",
       "workflow": "CI",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-29T10:17:12Z",
       "secs": 169
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-29T10:16:45Z",
-      "secs": 21
     }
   ],
   "releases": [],
@@ -553,6 +553,13 @@
       "at": "2026-12-29T09:05:02Z"
     },
     {
+      "repo": "elevate-hub",
+      "sha": "ce48699",
+      "msg": "Access: check",
+      "hidden": 65,
+      "at": "2026-12-29T09:03:06Z"
+    },
+    {
       "repo": "yalator-v2",
       "sha": "215155c",
       "msg": "fix(voucher): print",
@@ -565,6 +572,13 @@
       "msg": "Price Monitor",
       "hidden": 76,
       "at": "2026-12-29T07:52:03Z"
+    },
+    {
+      "repo": "elevate-hub",
+      "sha": "7f85d44",
+      "msg": "Access: check",
+      "hidden": 52,
+      "at": "2026-12-29T07:52:00Z"
     },
     {
       "repo": "elevate-hub",
@@ -701,6 +715,13 @@
     },
     {
       "repo": "elevate-hub",
+      "sha": "ae508d3",
+      "msg": "Access: show",
+      "hidden": 71,
+      "at": "2026-12-29T05:33:38Z"
+    },
+    {
+      "repo": "elevate-hub",
       "sha": "3162169",
       "msg": "Queue bucket:",
       "hidden": 64,
@@ -782,27 +803,6 @@
       "msg": "Hub emails:",
       "hidden": 84,
       "at": "2026-12-28T12:00:37Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "cf67c6a",
-      "msg": "fix(dashboard): address",
-      "hidden": 91,
-      "at": "2026-12-28T11:31:17Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "2da15f6",
-      "msg": "Access: Reps",
-      "hidden": 105,
-      "at": "2026-12-28T11:27:14Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "7534b14",
-      "msg": "test(dashboard): mock",
-      "hidden": 105,
-      "at": "2026-12-28T11:26:47Z"
     }
   ]
 }
