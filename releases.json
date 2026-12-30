@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-30T13:48:00.493Z",
+  "updatedAt": "2026-12-30T14:06:09.242Z",
   "stats": {
-    "commits7d": 137,
+    "commits7d": 136,
     "commits30d": 1105,
     "prsMerged7d": 40,
     "prsMerged30d": 229,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 45528,
-    "linesRemoved7d": 7475,
+    "linesAdded7d": 45444,
+    "linesRemoved7d": 7464,
     "linesAdded30d": 314364,
     "linesRemoved30d": 50815,
     "linesPartial": true,
-    "ciRuns7d": 164,
+    "ciRuns7d": 162,
     "ciPassRate7d": 98,
-    "ciRuns30d": 164,
+    "ciRuns30d": 162,
     "ciPassRate30d": 98
   },
   "lastRun": {
-    "repo": "elevate-hub",
+    "repo": "yalator-v2",
     "conclusion": "success",
-    "at": "2026-12-30T13:05:45Z"
+    "at": "2026-12-30T14:03:04Z"
   },
   "perDay": [
     {
@@ -438,6 +438,27 @@
   ],
   "recentRuns": [
     {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-30T14:03:04Z",
+      "secs": 22
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "CI",
+      "conclusion": "cancelled",
+      "at": "2026-12-30T14:02:49Z",
+      "secs": 341
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-30T13:57:25Z",
+      "secs": 17
+    },
+    {
       "repo": "elevate-hub",
       "workflow": "CI",
       "conclusion": "success",
@@ -499,27 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-30T08:41:51Z",
       "secs": 1383
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-30T08:40:51Z",
-      "secs": 1331
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-30T08:21:35Z",
-      "secs": 979
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "cancelled",
-      "at": "2026-12-30T08:19:20Z",
-      "secs": 786
     }
   ],
   "releases": [],
