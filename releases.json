@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-31T07:18:34.590Z",
+  "updatedAt": "2026-12-31T07:33:52.301Z",
   "stats": {
-    "commits7d": 117,
-    "commits30d": 1096,
-    "prsMerged7d": 36,
-    "prsMerged30d": 226,
+    "commits7d": 119,
+    "commits30d": 1095,
+    "prsMerged7d": 37,
+    "prsMerged30d": 227,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
-    "linesAdded7d": 40708,
-    "linesRemoved7d": 7026,
-    "linesAdded30d": 304768,
-    "linesRemoved30d": 50519,
+    "linesAdded7d": 41011,
+    "linesRemoved7d": 7193,
+    "linesAdded30d": 300107,
+    "linesRemoved30d": 49530,
     "linesPartial": true,
-    "ciRuns7d": 163,
-    "ciPassRate7d": 98,
-    "ciRuns30d": 163,
-    "ciPassRate30d": 98
+    "ciRuns7d": 161,
+    "ciPassRate7d": 97,
+    "ciRuns30d": 161,
+    "ciPassRate30d": 97
   },
   "lastRun": {
     "repo": "elevate-hub",
     "conclusion": "failure",
-    "at": "2026-12-31T07:13:12Z"
+    "at": "2026-12-31T07:32:59Z"
   },
   "perDay": [
     {
@@ -194,9 +194,9 @@
     },
     {
       "day": "2026-12-30",
-      "commits": 7,
-      "added": 558,
-      "removed": 166
+      "commits": 9,
+      "added": 861,
+      "removed": 333
     },
     {
       "day": "2026-12-31",
@@ -208,23 +208,23 @@
   "languages": [
     {
       "lang": "Python",
-      "added": 128330,
-      "removed": 13425
+      "added": 126252,
+      "removed": 13380
     },
     {
       "lang": "TypeScript",
-      "added": 100046,
-      "removed": 20137
+      "added": 100152,
+      "removed": 20268
     },
     {
       "lang": "HTML",
-      "added": 29128,
-      "removed": 13974
+      "added": 26723,
+      "removed": 12899
     },
     {
       "lang": "Other",
-      "added": 28482,
-      "removed": 1241
+      "added": 28396,
+      "removed": 1309
     },
     {
       "lang": "JSON",
@@ -237,9 +237,9 @@
       "removed": 1066
     },
     {
-      "lang": "JavaScript",
-      "added": 3197,
-      "removed": 625
+      "lang": "YAML",
+      "added": 2999,
+      "removed": 557
     }
   ],
   "heatmap": [
@@ -281,7 +281,7 @@
       11,
       22,
       8,
-      32,
+      29,
       29,
       23,
       35,
@@ -314,8 +314,8 @@
       19,
       12,
       20,
-      6,
-      8,
+      7,
+      9,
       5,
       9,
       19,
@@ -429,14 +429,28 @@
   "byRepo": [
     {
       "repo": "elevate-hub",
-      "commits": 634
+      "commits": 632
     },
     {
       "repo": "yalator-v2",
-      "commits": 462
+      "commits": 463
     }
   ],
   "recentRuns": [
+    {
+      "repo": "elevate-hub",
+      "workflow": "CI",
+      "conclusion": "failure",
+      "at": "2026-12-31T07:32:59Z",
+      "secs": 10
+    },
+    {
+      "repo": "yalator-v2",
+      "workflow": "Controlled drain",
+      "conclusion": "success",
+      "at": "2026-12-31T07:27:01Z",
+      "secs": 19
+    },
     {
       "repo": "elevate-hub",
       "workflow": "CI",
@@ -506,24 +520,24 @@
       "conclusion": "success",
       "at": "2026-12-31T02:15:23Z",
       "secs": 18
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "Controlled drain",
-      "conclusion": "success",
-      "at": "2026-12-31T02:14:28Z",
-      "secs": 17
-    },
-    {
-      "repo": "yalator-v2",
-      "workflow": "CI",
-      "conclusion": "success",
-      "at": "2026-12-30T15:35:51Z",
-      "secs": 1002
     }
   ],
   "releases": [],
   "commits": [
+    {
+      "repo": "yalator-v2",
+      "sha": "f718c25",
+      "msg": "fix(b2c): price",
+      "hidden": 50,
+      "at": "2026-12-30T15:19:00Z"
+    },
+    {
+      "repo": "yalator-v2",
+      "sha": "78c01ab",
+      "msg": "feat(b2c): price",
+      "hidden": 39,
+      "at": "2026-12-30T14:31:59Z"
+    },
     {
       "repo": "yalator-v2",
       "sha": "6f3e8e6",
@@ -789,20 +803,6 @@
       "msg": "fix(rayna): address",
       "hidden": 36,
       "at": "2026-12-29T05:51:02Z"
-    },
-    {
-      "repo": "yalator-v2",
-      "sha": "84788b2",
-      "msg": "feat(voucher): full-width",
-      "hidden": 39,
-      "at": "2026-12-29T05:48:38Z"
-    },
-    {
-      "repo": "elevate-hub",
-      "sha": "36b4d7b",
-      "msg": "fix: Keep",
-      "hidden": 52,
-      "at": "2026-12-29T05:42:42Z"
     }
   ]
 }
