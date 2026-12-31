@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-31T08:21:22.073Z",
+  "updatedAt": "2026-12-31T08:33:18.411Z",
   "stats": {
     "commits7d": 117,
-    "commits30d": 1093,
-    "prsMerged7d": 31,
+    "commits30d": 1092,
+    "prsMerged7d": 29,
     "prsMerged30d": 227,
     "releases30d": 0,
     "activeRepos7d": 2,
     "activeRepos30d": 2,
     "linesAdded7d": 35293,
     "linesRemoved7d": 7062,
-    "linesAdded30d": 300076,
-    "linesRemoved30d": 49524,
+    "linesAdded30d": 299714,
+    "linesRemoved30d": 49350,
     "linesPartial": true,
-    "ciRuns7d": 162,
+    "ciRuns7d": 157,
     "ciPassRate7d": 98,
-    "ciRuns30d": 162,
+    "ciRuns30d": 157,
     "ciPassRate30d": 98
   },
   "lastRun": {
     "repo": "yalator-v2",
-    "conclusion": "success",
-    "at": "2026-12-31T08:18:39Z"
+    "conclusion": "skipped",
+    "at": "2026-12-31T08:28:19Z"
   },
   "perDay": [
     {
@@ -208,8 +208,8 @@
   "languages": [
     {
       "lang": "Python",
-      "added": 126225,
-      "removed": 13378
+      "added": 126053,
+      "removed": 13345
     },
     {
       "lang": "TypeScript",
@@ -218,8 +218,8 @@
     },
     {
       "lang": "HTML",
-      "added": 26723,
-      "removed": 12899
+      "added": 26533,
+      "removed": 12758
     },
     {
       "lang": "Other",
@@ -282,7 +282,7 @@
       22,
       8,
       27,
-      29,
+      28,
       23,
       35,
       15,
@@ -429,7 +429,7 @@
   "byRepo": [
     {
       "repo": "elevate-hub",
-      "commits": 631
+      "commits": 630
     },
     {
       "repo": "yalator-v2",
@@ -437,6 +437,13 @@
     }
   ],
   "recentRuns": [
+    {
+      "repo": "yalator-v2",
+      "workflow": "Claude Mention",
+      "conclusion": "skipped",
+      "at": "2026-12-31T08:28:19Z",
+      "secs": 1
+    },
     {
       "repo": "yalator-v2",
       "workflow": "Controlled drain",
@@ -513,13 +520,6 @@
       "conclusion": "success",
       "at": "2026-12-31T07:45:06Z",
       "secs": 1104
-    },
-    {
-      "repo": "elevate-hub",
-      "workflow": "CI",
-      "conclusion": "failure",
-      "at": "2026-12-31T07:43:15Z",
-      "secs": 23
     }
   ],
   "releases": [],
